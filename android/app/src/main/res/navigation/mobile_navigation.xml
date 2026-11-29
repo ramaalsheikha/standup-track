@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/nav_splash_One">
+
+    <!-- Splash Screens -->
+    <fragment
+        android:id="@+id/nav_splash_One"
+        android:name="com.example.standuptrackapp.presentation.splash.SplashOneFragment"
+        android:label="SplashOneFragment" />
+
+    <fragment
+        android:id="@+id/nav_splash_two"
+        android:name="com.example.standuptrackapp.presentation.splash.SplashTwoFragment"
+        android:label="SplashTwoFragment" />
+
+    <fragment
+        android:id="@+id/nav_splash_three"
+        android:name="com.example.standuptrackapp.presentation.splash.SplashThreeFragment"
+        android:label="SplashThreeFragment" />
+
+    <!-- Auth Screens -->
+    <fragment
+        android:id="@+id/nav_notification"
+        android:name="com.example.standuptrackapp.presentation.auth.NotificationFragment"
+        android:label="NotificationFragment" />
+
+    <fragment
+        android:id="@+id/nav_login"
+        android:name="com.example.standuptrackapp.presentation.auth.LoginFragment"
+        android:label="LoginFragment" />
+
+    <fragment
+        android:id="@+id/nav_register"
+        android:name="com.example.standuptrackapp.presentation.auth.RegisterFragment"
+        android:label="RegisterFragment" />
+
+    <fragment
+        android:id="@+id/nav_success"
+        android:name="com.example.standuptrackapp.presentation.auth.SuccessFragment"
+        android:label="SuccessFragment" />
+
+    <!-- Forgot Password Flow -->
+    <fragment
+        android:id="@+id/nav_forget_password_one"
+        android:name="com.example.standuptrackapp.presentation.forgetpassword.ForgetPasswordOneFragment"
+        android:label="ForgetPasswordOneFragment" />
+
+    <fragment
+        android:id="@+id/nav_forget_password_two"
+        android:name="com.example.standuptrackapp.presentation.forgetpassword.ForgetPasswordTwoFragment"
+        android:label="ForgetPasswordTwoFragment" />
+
+    <fragment
+        android:id="@+id/nav_forget_password_three"
+        android:name="com.example.standuptrackapp.presentation.forgetpassword.ForgetPasswordThreeFragment"
+        android:label="ForgetPasswordThreeFragment" />
+
+    <!-- Owner/Team Lead Home -->
+    <fragment
+        android:id="@+id/nav_dashboard"
+        android:name="com.example.standuptrackapp.presentation.home.DashboardFragment"
+        android:label="Dashboard" />
+
+    <!-- Team Member Home -->
+    <fragment
+        android:id="@+id/nav_member_home"
+        android:name="com.example.standuptrackapp.presentation.home.MemberHomeFragment"
+        android:label="Home" />
+
+    <!-- User Management (Owner/Team Lead only) -->
+    <fragment
+        android:id="@+id/nav_user_management"
+        android:name="com.example.standuptrackapp.presentation.users.UserManagementFragment"
+        android:label="Users" />
+
+    <fragment
+        android:id="@+id/nav_user_details"
+        android:name="com.example.standuptrackapp.presentation.users.UserDetailsFragment"
+        android:label="User Details" />
+
+    <!-- ✅ NEW: Reports Tab Container (shows TabLayout for Team Lead) -->
+    <fragment
+        android:id="@+id/reportsTabContainerFragment"
+        android:name="com.example.standuptrackapp.presentation.reports.ReportsTabContainerFragment"
+        android:label="Reports" />
+
+    <!-- Team Reports (standalone or in tab) -->
+    <fragment
+        android:id="@+id/nav_team_reports"
+        android:name="com.example.standuptrackapp.presentation.reports.TeamReportsFragment"
+        android:label="Team Reports" />
+
+    <!-- My Reports (standalone or in tab) -->
+    <fragment
+        android:id="@+id/nav_my_reports"
+        android:name="com.example.standuptrackapp.presentation.reports.MyReportsFragment"
+        android:label="My Reports" />
+
+    <!-- Report Details -->
+    <fragment
+        android:id="@+id/nav_reports_details"
+        android:name="com.example.standuptrackapp.presentation.reports.ReportsDetailsFragment"
+        android:label="Report Details" />
+
+    <!-- Daily Standup Submission -->
+    <fragment
+        android:id="@+id/nav_daily_standup_submission"
+        android:name="com.example.standuptrackapp.presentation.reports.DailyStandupSubmissionFragment"
+        android:label="Submit Report" />
+
+    <!-- Settings -->
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.standuptrackapp.presentation.settings.SettingsFragment"
+        android:label="Settings" />
+
+    <fragment
+        android:id="@+id/nav_help_support"
+        android:name="com.example.standuptrackapp.presentation.settings.HelpSupportFragment"
+        android:label="Help &amp; Support" />
+
+    <!-- Recent Activity -->
+    <fragment
+        android:id="@+id/nav_recent_activity"
+        android:name="com.example.standuptrackapp.presentation.home.RecentActivityFragment"
+        android:label="Recent Activity" />
+
+</navigation>

@@ -1,0 +1,896 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Arabic (ar) string resources for StandupTrack.
+    File location: res/values-ar/strings.xml
+    Text direction: RTL — layouts using start/end attributes mirror automatically.
+    Numbers: standard Western digits are used (Android handles locale numerals via TextView).
+-->
+<resources>
+    <string name="app_name">StandupTrack</string>
+    <string name="hello_blank_fragment">مرحباً بالشاشة الفارغة</string>
+
+    <!-- ── Splash ─────────────────────────────────────────────────────────── -->
+    <string name="track_your_daily_progress">تتبع تقدمك اليومي</string>
+    <string name="stay_accountable_and_build_productive_habits_with_daily_stand_ups">ابقَ مسؤولاً وابنِ عادات منتجة من خلال اجتماعات الوقوف اليومية</string>
+    <string name="next">التالي</string>
+    <string name="skip">تخطى</string>
+    <string name="rocket_icon">أيقونة الصاروخ</string>
+    <string name="daily_reminders">تذكيرات يومية</string>
+    <string name="get_notified_to_submit_your_daily_report_and_maintain_your_streak">احصل على إشعار لإرسال تقريرك اليومي والحفاظ على سلسلتك</string>
+    <string name="back">رجوع</string>
+    <string name="bell_icon">أيقونة الجرس</string>
+    <string name="earn_rewards">اكسب المكافآت</string>
+    <string name="compete_on_the_leaderboard_and_showcase_your_consistency">تنافس على لوحة المتصدرين وأثبت استمراريتك</string>
+    <string name="get_started">ابدأ الآن</string>
+    <string name="trophy_icon">أيقونة الكأس</string>
+
+    <!-- Splash alternate names -->
+    <string name="btn_next">التالي</string>
+    <string name="btn_skip">تخطى</string>
+    <string name="btn_get_started">ابدأ الآن</string>
+    <string name="btn_back">رجوع</string>
+
+    <!-- ── Notification ───────────────────────────────────────────────────── -->
+    <string name="dont_miss_updates">لا تفوّت التحديثات</string>
+    <string name="enable_notifications_to_receive_daily_reminders_and_progress_updates">فعّل الإشعارات لتلقي تذكيرات يومية وتحديثات التقدم</string>
+    <string name="enable_notifications">تفعيل الإشعارات</string>
+    <string name="maybe_later">ربما لاحقاً</string>
+    <string name="notification_bell_icon">أيقونة جرس الإشعارات</string>
+
+    <string name="notif_title">لا تفوّت التحديثات</string>
+    <string name="notif_desc">فعّل الإشعارات لتلقي تذكيرات يومية وتحديثات التقدم</string>
+    <string name="btn_enable_notifications">تفعيل الإشعارات</string>
+    <string name="btn_maybe_later">ربما لاحقاً</string>
+
+    <!-- ── Login ──────────────────────────────────────────────────────────── -->
+    <string name="welcome_back">مرحباً بعودتك!</string>
+    <string name="sign_in_to_your_organization_account">سجّل الدخول إلى حساب مؤسستك</string>
+    <string name="your_work_email">بريدك الإلكتروني للعمل</string>
+    <string name="your_name">اسمك</string>
+    <string name="your_password">كلمة المرور</string>
+    <string name="sign_in">تسجيل الدخول</string>
+    <string name="forgot_password">نسيت كلمة المرور؟</string>
+    <string name="dont_have_an_account">ليس لديك حساب؟</string>
+    <string name="app_logo">شعار التطبيق</string>
+    <string name="owner_icon">أيقونة المالك</string>
+    <string name="team_lead_icon">أيقونة قائد الفريق</string>
+    <string name="trainee_icon">أيقونة عضو الفريق</string>
+
+    <string name="login_title">مرحباً بعودتك!</string>
+    <string name="login_subtitle">سجّل الدخول إلى حساب مؤسستك</string>
+    <string name="hint_email">البريد الإلكتروني للعمل</string>
+    <string name="hint_password">كلمة المرور</string>
+    <string name="btn_sign_in">تسجيل الدخول</string>
+    <string name="link_forgot_password">نسيت كلمة المرور؟</string>
+    <string name="link_no_account">ليس لديك حساب؟</string>
+
+    <!-- ── Forgot Password ────────────────────────────────────────────────── -->
+    <string name="reset_your_password">إعادة تعيين كلمة المرور</string>
+    <string name="enter_your_company_email_for_reset_instructions">أدخل بريد شركتك للحصول على تعليمات إعادة التعيين</string>
+    <string name="your_company_email">بريد شركتك الإلكتروني</string>
+    <string name="send_reset_link">إرسال رابط الإعادة</string>
+    <string name="remember_your_password">تتذكر كلمة المرور؟</string>
+    <string name="back_to_sign_in">العودة لتسجيل الدخول</string>
+    <string name="check_your_email">تحقق من بريدك</string>
+    <string name="verification_description">أرسلنا رمز التحقق إلى</string>
+    <string name="default_email">example@email.com</string>
+    <string name="didnt_receive_code">لم تستلم الرمز؟</string>
+    <string name="resend_timer">إعادة الإرسال خلال 47 ثانية</string>
+    <string name="verify_code">التحقق من الرمز</string>
+    <string name="email_icon">أيقونة البريد</string>
+    <string name="create_new_password">إنشاء كلمة مرور جديدة</string>
+    <string name="enter_new_password_below">أدخل كلمة مرورك الجديدة أدناه</string>
+    <string name="new_password">كلمة المرور الجديدة</string>
+    <string name="confirm_new_password">تأكيد كلمة المرور الجديدة</string>
+    <string name="reset_password">إعادة تعيين كلمة المرور</string>
+    <string name="password_updated">تم تحديث كلمة المرور!</string>
+    <string name="password_reset_success_message">تمت إعادة تعيين كلمة مرورك بنجاح</string>
+    <string name="continue_to_sign_in">المتابعة لتسجيل الدخول</string>
+    <string name="success_icon">أيقونة النجاح</string>
+
+    <string name="forgot_title">إعادة تعيين كلمة المرور</string>
+    <string name="forgot_subtitle">أدخل بريد شركتك للحصول على تعليمات إعادة التعيين</string>
+    <string name="btn_send_reset">إرسال رابط الإعادة</string>
+    <string name="link_back_to_login">العودة لتسجيل الدخول</string>
+    <string name="verify_title">تحقق من بريدك</string>
+    <string name="verify_subtitle">أرسلنا رمز التحقق إلى</string>
+    <string name="btn_verify">التحقق من الرمز</string>
+    <string name="link_resend">لم تستلم الرمز؟</string>
+    <string name="new_password_title">إنشاء كلمة مرور جديدة</string>
+    <string name="new_password_subtitle">أدخل كلمة مرورك الجديدة أدناه</string>
+    <string name="hint_new_password">كلمة المرور الجديدة</string>
+    <string name="hint_confirm_new_password">تأكيد كلمة المرور الجديدة</string>
+    <string name="btn_reset_password">إعادة تعيين كلمة المرور</string>
+    <string name="success_title">تم تحديث كلمة المرور!</string>
+    <string name="success_subtitle">تمت إعادة تعيين كلمة مرورك بنجاح</string>
+    <string name="btn_continue_sign_in">المتابعة لتسجيل الدخول</string>
+
+    <!-- ── Register ───────────────────────────────────────────────────────── -->
+    <string name="app_name_standup">StandUpTrack</string>
+    <string name="create_organization">إنشاء مؤسسة</string>
+    <string name="start_tracking_standups">ابدأ في تتبع اجتماعات فريقك اليومية</string>
+    <string name="your_organization_name">اسم مؤسستك</string>
+    <string name="you_will_be_owner">ستكون مالك هذه المؤسسة</string>
+    <string name="create_password_hint">أنشئ كلمة مرور (6 أحرف على الأقل)</string>
+    <string name="confirm_password">تأكيد كلمة المرور</string>
+    <string name="agree_to_terms">أوافق على شروط الخدمة وسياسة الخصوصية</string>
+    <string name="already_have_account">هل لديك حساب بالفعل؟ &lt;b&gt;سجّل الدخول هنا&lt;/b&gt;</string>
+
+    <string name="register_title">إنشاء مؤسسة</string>
+    <string name="register_subtitle">ابدأ في تتبع اجتماعات فريقك اليومية</string>
+    <string name="hint_org_name">اسم المؤسسة</string>
+    <string name="hint_your_name">اسمك</string>
+    <string name="hint_create_password">كلمة المرور (6 أحرف على الأقل)</string>
+    <string name="hint_confirm_password">تأكيد كلمة المرور</string>
+    <string name="label_owner_notice">ستكون مالك هذه المؤسسة</string>
+    <string name="label_agree_terms">أوافق على شروط الخدمة وسياسة الخصوصية</string>
+    <string name="link_have_account">هل لديك حساب؟ سجّل الدخول</string>
+    <string name="btn_create_org">إنشاء المؤسسة</string>
+    <string name="link_sign_in">تسجيل الدخول</string>
+
+    <!-- ── Settings ───────────────────────────────────────────────────────── -->
+    <string name="profile_and_settings">الملف الشخصي والإعدادات</string>
+    <string name="manage_your_account_and_preferences">إدارة حسابك وتفضيلاتك</string>
+    <string name="profile_information">معلومات الملف الشخصي</string>
+    <string name="edit">تعديل</string>
+    <string name="profile_picture">صورة الملف الشخصي</string>
+    <string name="name">الاسم</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="email_cannot_be_changed">لا يمكن تغيير البريد الإلكتروني</string>
+    <string name="organization">المؤسسة</string>
+    <string name="your_role">دورك</string>
+    <string name="notification_settings">إعدادات الإشعارات</string>
+    <string name="get_notified_to_submit_your_daily_report">احصل على إشعار لإرسال تقريرك اليومي</string>
+    <string name="reminder_time">وقت التذكير</string>
+    <string name="app_preferences">تفضيلات التطبيق</string>
+    <string name="theme">المظهر</string>
+    <string name="light">فاتح</string>
+    <string name="language">اللغة</string>
+    <string name="english">English</string>
+    <string name="account_actions">إجراءات الحساب</string>
+    <string name="help_and_support">المساعدة والدعم</string>
+    <string name="danger_zone">منطقة الخطر</string>
+    <string name="irreversible_actions">إجراءات لا يمكن التراجع عنها</string>
+    <string name="delete_account">حذف الحساب</string>
+    <string name="standuptrack_version">StandUpTrack الإصدار 1.0.0</string>
+    <string name="log_out">تسجيل الخروج</string>
+    <string name="clock_icon">أيقونة الساعة</string>
+    <string name="dropdown_icon">أيقونة القائمة المنسدلة</string>
+    <string name="save_changes">حفظ التغييرات</string>
+    <string name="cancel">إلغاء</string>
+    <string name="dark">داكن</string>
+    <string name="auto">تلقائي</string>
+    <string name="arabic">العربية</string>
+
+    <string name="settings_title">الملف الشخصي والإعدادات</string>
+    <string name="settings_subtitle">إدارة حسابك وتفضيلاتك</string>
+    <string name="section_profile">معلومات الملف الشخصي</string>
+    <string name="label_profile_picture">صورة الملف الشخصي</string>
+    <string name="label_email_note">لا يمكن تغيير البريد الإلكتروني</string>
+    <string name="label_organisation">المؤسسة</string>
+    <string name="label_your_role">دورك</string>
+    <string name="section_notifications">إعدادات الإشعارات</string>
+    <string name="label_daily_reminders">تذكيرات يومية</string>
+    <string name="label_reminder_desc">احصل على إشعار لإرسال تقريرك اليومي</string>
+    <string name="label_reminder_time">وقت التذكير</string>
+    <string name="default_reminder_time">09:00 مساءً</string>
+    <string name="section_preferences">تفضيلات التطبيق</string>
+    <string name="label_theme">المظهر</string>
+    <string name="label_language">اللغة</string>
+    <string name="option_light">فاتح</string>
+    <string name="option_dark">داكن</string>
+    <string name="option_auto">تلقائي</string>
+    <string name="option_english">English</string>
+    <string name="option_arabic">العربية</string>
+    <string name="section_account">إجراءات الحساب</string>
+    <string name="btn_help">المساعدة والدعم</string>
+    <string name="section_danger">منطقة الخطر</string>
+    <string name="danger_desc">إجراءات لا يمكن التراجع عنها</string>
+    <string name="btn_delete_account">حذف الحساب</string>
+    <string name="btn_logout">تسجيل الخروج</string>
+    <string name="label_version">StandUpTrack الإصدار 1.0.0</string>
+    <string name="btn_edit">تعديل</string>
+    <string name="btn_save_changes">حفظ التغييرات</string>
+
+    <!-- ── Dashboard ──────────────────────────────────────────────────────── -->
+    <string name="users_icon">أيقونة المستخدمين</string>
+    <string name="leads_icon">أيقونة القادة</string>
+    <string name="reports_icon">أيقونة التقارير</string>
+    <string name="trend_up">اتجاه تصاعدي</string>
+    <string name="chart_icon">أيقونة المخطط</string>
+    <string name="growth_icon">أيقونة النمو</string>
+    <string name="fire_icon">أيقونة النار</string>
+    <string name="add_user_icon">أيقونة إضافة مستخدم</string>
+    <string name="search_icon">أيقونة البحث</string>
+    <string name="activity_icon">أيقونة النشاط</string>
+    <string name="view_all">عرض الكل</string>
+    <string name="back_button">رجوع</string>
+    <string name="no_activity">لا يوجد نشاط</string>
+    <string name="owner_name">اسم المالك</string>
+
+    <string name="welcome_back_format">مرحباً بعودتك، %s</string>
+    <string name="subtitle_owner_dashboard">%s • لوحة تحكم المالك</string>
+    <string name="subtitle_team_lead_dashboard">%s • لوحة تحكم قائد الفريق</string>
+    <string name="subtitle_dashboard">%s • لوحة التحكم</string>
+    <string name="label_total_users">إجمالي المستخدمين</string>
+    <string name="label_my_trainees">أعضاء فريقي</string>
+    <string name="label_my_progress">تقدمي</string>
+    <string name="users_added_this_week">+%d هذا الأسبوع</string>
+    <string name="team_leads_added_this_month">+%d هذا الشهر</string>
+    <string name="trainees_added_this_week">+%d هذا الأسبوع</string>
+    <string name="completion_percent">%d%% اكتمال</string>
+
+    <string name="hello_format">مرحباً، %s!</string>
+    <string name="subtitle_owner">%s • لوحة تحكم المالك</string>
+    <string name="subtitle_team_lead">%s • لوحة تحكم قائد الفريق</string>
+    <string name="subtitle_member">%s • لوحة التحكم</string>
+    <string name="today_format">اليوم، %s • %s</string>
+    <string name="label_team_leads">قادة الفريق</string>
+    <string name="label_team_members">أعضاء الفريق</string>
+    <string name="label_my_team">فريقي</string>
+    <string name="label_reports_today">تقارير اليوم</string>
+    <string name="label_compliance">الالتزام</string>
+    <string name="label_team_growth">نمو الفريق</string>
+    <string name="label_active_streaks">السلاسل النشطة</string>
+    <string name="label_daily_avg">المتوسط اليومي</string>
+    <string name="stat_users_this_week">+%d هذا الأسبوع</string>
+    <string name="stat_this_month">+%d هذا الشهر</string>
+    <string name="stat_completion">%d%% اكتمال</string>
+    <string name="stat_of_users">%d من %d مستخدمين (%d%%)</string>
+    <string name="stat_users">%d مستخدم</string>
+    <string name="stat_zero_users">0 مستخدمين</string>
+    <string name="stat_growth_neutral">+0%%</string>
+    <string name="btn_view_all">عرض الكل</string>
+    <string name="btn_submit_report">إرسال تقرير اليوم</string>
+    <string name="label_recent_activity">النشاط الأخير</string>
+    <string name="empty_activity">لا يوجد نشاط حديث</string>
+
+    <string name="user_placeholder">مستخدم</string>
+    <string name="organisation_placeholder">المؤسسة</string>
+    <string name="placeholder_user">مستخدم</string>
+    <string name="placeholder_org">المؤسسة</string>
+
+    <!-- Streak -->
+    <string name="streak_title_format"> سلسلة %d يوم!</string>
+    <string name="streak_goal_format">%d/%d أيام</string>
+    <string name="streak_progress">تقدم السلسلة</string>
+    <string name="streak_keep_going">استمر! %d %s أخرى حتى هدفك الأسبوعي</string>
+    <string name="streak_day">يوم</string>
+    <string name="streak_days">أيام</string>
+    <string name="streak_goal_reached">رائع! لقد حققت هدفك الأسبوعي! 🎉</string>
+    <string name="label_productive_hours">ساعات الإنتاج</string>
+    <string name="label_activity_level">مستوى النشاط</string>
+    <string name="activity_level_highly_active">نشاط عالٍ جداً</string>
+    <string name="activity_level_very_active">نشاط عالٍ</string>
+    <string name="activity_level_active">نشط</string>
+    <string name="activity_level_moderately_active">نشاط متوسط</string>
+    <string name="activity_level_low_activity">نشاط منخفض</string>
+    <string name="activity_level_not_active">غير نشط</string>
+    <string name="activity_level_no_data">لا توجد بيانات</string>
+    <string name="activity_level_unknown">غير معروف</string>
+
+    <string name="label_recent_updates">آخر التحديثات</string>
+    <string name="status_submitted"> مُرسَل</string>
+    <string name="link_view_report">عرض التقرير كاملاً ←</string>
+
+    <!-- ── User Management ────────────────────────────────────────────────── -->
+    <string name="user_details">تفاصيل المستخدم</string>
+    <string name="view_and_manage_user_information">عرض معلومات المستخدم وإدارتها</string>
+    <string name="role">الدور</string>
+    <string name="joined">تاريخ الانضمام</string>
+    <string name="remove_user">إزالة المستخدم</string>
+    <string name="user_icon">أيقونة المستخدم</string>
+    <string name="role_icon">أيقونة الدور</string>
+    <string name="calendar_icon">أيقونة التقويم</string>
+    <string name="remove_user_confirmation">إزالة المستخدم؟</string>
+    <string name="remove_user_message_format">هل أنت متأكد من إزالة %s من مؤسستك؟ لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="remove">إزالة</string>
+    <string name="select_role">اختر الدور</string>
+    <string name="save_role">حفظ الدور</string>
+    <string name="dash">–</string>
+
+    <string name="user_mgmt_title">إدارة المستخدمين</string>
+    <string name="user_mgmt_subtitle">إدارة أعضاء المؤسسة</string>
+    <string name="section_add_user">إضافة مستخدم جديد</string>
+    <string name="hint_user_name">الاسم الكامل</string>
+    <string name="hint_user_email">عنوان البريد الإلكتروني</string>
+    <string name="btn_add_user">إضافة مستخدم</string>
+    <string name="hint_search_users">البحث عن مستخدمين…</string>
+    <string name="label_members_header">الأعضاء</string>
+    <string name="user_details_title">تفاصيل المستخدم</string>
+    <string name="user_details_subtitle">عرض معلومات المستخدم وإدارتها</string>
+    <string name="label_name">الاسم</string>
+    <string name="label_email">البريد الإلكتروني</string>
+    <string name="dialog_remove_user_title">إزالة المستخدم؟</string>
+    <string name="dialog_remove_user_msg">هل أنت متأكد من إزالة %s من مؤسستك؟ لا يمكن التراجع عن ذلك.</string>
+    <string name="btn_remove">إزالة</string>
+
+    <string-array name="role_options">
+        <item>عضو فريق</item>
+        <item>قائد فريق</item>
+    </string-array>
+
+    <string-array name="assignable_roles">
+        <item>قائد فريق</item>
+        <item>عضو فريق</item>
+    </string-array>
+
+    <!-- ── Reports ────────────────────────────────────────────────────────── -->
+    <string name="team_reports">تقارير الفريق</string>
+    <string name="view_all_organization_reports">عرض جميع تقارير المؤسسة</string>
+    <string name="search_by_name">البحث بالاسم…</string>
+    <string name="productive_hours">ساعات الإنتاج:</string>
+    <string name="view_details">عرض التفاصيل</string>
+    <string name="daily_report">التقرير اليومي</string>
+    <string name="edit_report">تعديل التقرير</string>
+    <string name="edit_hours">تعديل الساعات</string>
+    <string name="make_changes_below">أجرِ التغييرات أدناه</string>
+    <string name="what_did_i_do"> ماذا فعلت؟</string>
+    <string name="what_will_i_do"> ماذا سأفعل؟</string>
+    <string name="are_there_any_blocks"> هل هناك عقبات؟</string>
+    <string name="productive_hours_label"> ساعات الإنتاج</string>
+    <string name="work_details"> تفاصيل العمل</string>
+    <string name="schedule_type">نوع الجدول</string>
+    <string name="work_location">موقع العمل</string>
+    <string name="standup_meeting">اجتماع الوقوف</string>
+    <string name="attended">حضرت</string>
+    <string name="full_time">دوام كامل</string>
+    <string name="part_time">دوام جزئي</string>
+    <string name="contract">عقد</string>
+    <string name="office">مكتب</string>
+    <string name="remote">عن بُعد</string>
+    <string name="hybrid">هجين</string>
+    <string name="hours_format">%s ساعة</string>
+    <string name="no_blockers">لا توجد عقبات مُبلَّغ عنها</string>
+    <string name="submitted_at_format">أُرسِل في: %s</string>
+    <string name="updated_at_format">حُدِّث في: %s</string>
+    <string name="delete_report_title">حذف التقرير</string>
+    <string name="delete_report_message">هل أنت متأكد من حذف هذا التقرير؟ لا يمكن التراجع عن ذلك.</string>
+
+    <string name="my_reports">تقاريري</string>
+    <string name="trainees_reports">تقارير الفريق</string>
+    <string name="select_reports_title">اختر التقارير للعرض</string>
+    <string name="select_reports_subtitle">اختر التقارير التي تريد عرضها</string>
+    <string name="view_my_reports">عرض تقاريرك اليومية الشخصية</string>
+    <string name="view_team_reports">عرض تقارير جميع أعضاء الفريق اليومية</string>
+    <string name="my_reports_title">تقاريري</string>
+    <string name="my_reports_subtitle">تقاريرك اليومية المُرسَلة</string>
+    <string name="hint_search_date_content">البحث بالتاريخ أو المحتوى…</string>
+    <string name="empty_reports">لا توجد تقارير</string>
+    <string name="empty_reports_hint">ابدأ بإرسال تقريرك اليومي الأول!</string>
+    <string name="tab_my_reports">تقاريري</string>
+    <string name="tab_team_reports">تقارير الفريق</string>
+    <string name="label_you">أنت</string>
+    <string name="hours_suffix">س</string>
+    <string name="screen_daily_report">التقرير اليومي</string>
+    <string name="screen_edit_report">تعديل التقرير</string>
+    <string name="subtitle_make_changes">أجرِ التغييرات أدناه</string>
+    <string name="section_what_did"> ماذا فعلت؟</string>
+    <string name="section_what_will"> ماذا سأفعل؟</string>
+    <string name="section_blockers"> عقبات؟ (اختياري)</string>
+    <string name="section_hours"> ساعات الإنتاج</string>
+    <string name="section_work_details"> تفاصيل العمل</string>
+    <string name="hint_what_did">صف المهام التي أنجزتها…</string>
+    <string name="hint_what_will">صف العمل المخطط له…</string>
+    <string name="hint_blockers">أي عقبات أو موانع…</string>
+    <string name="hint_hours">مثل: 6.5</string>
+    <string name="helper_hours">كم ساعة كنت منتجاً فعلياً؟</string>
+    <string name="label_schedule_type">نوع الجدول</string>
+    <string name="label_work_location">موقع العمل</string>
+    <string name="label_standup">اجتماع الوقوف</string>
+    <string name="radio_full_time">دوام كامل</string>
+    <string name="radio_part_time">دوام جزئي</string>
+    <string name="radio_contract">عقد</string>
+    <string name="radio_office">مكتب</string>
+    <string name="radio_remote">عن بُعد</string>
+    <string name="radio_hybrid">هجين</string>
+    <string name="radio_attended">حضرت</string>
+    <string name="radio_missed">غبت</string>
+    <string name="radio_late">تأخرت</string>
+    <string name="hint_missed_reason">سبب الغياب</string>
+    <string name="label_productive_hours_card">ساعات الإنتاج</string>
+    <string name="label_standup_card">اجتماع الوقوف</string>
+    <string name="label_schedule_card">نوع الجدول</string>
+    <string name="label_work_location_card">موقع العمل</string>
+    <string name="label_no_blockers">لا توجد عقبات مُبلَّغ عنها</string>
+    <string name="label_missed_reason">سبب الغياب:</string>
+    <string name="label_submitted_at">أُرسِل في: %s</string>
+    <string name="label_updated_at">حُدِّث في: %s</string>
+    <string name="schedule_full_time">دوام كامل</string>
+    <string name="schedule_part_time">دوام جزئي</string>
+    <string name="schedule_contract">عقد</string>
+    <string name="location_office">مكتب</string>
+    <string name="location_remote">عن بُعد</string>
+    <string name="location_hybrid">هجين</string>
+    <string name="dialog_select_reports_title">اختر التقارير</string>
+    <string name="dialog_select_reports_subtitle">أي التقارير تريد عرضها؟</string>
+    <string name="dialog_my_reports_desc">عرض تقاريرك اليومية الشخصية</string>
+    <string name="dialog_team_reports_desc">عرض تقارير جميع أعضاء الفريق اليومية</string>
+    <string name="btn_edit_hours">تعديل الساعات</string>
+    <string name="btn_edit_report">تعديل</string>
+    <string name="btn_save">حفظ</string>
+    <string name="btn_delete">حذف</string>
+    <string name="btn_submit_daily">إرسال التقرير اليومي</string>
+    <string name="dialog_delete_report_title">حذف التقرير</string>
+    <string name="dialog_delete_report_msg">هل أنت متأكد من حذف هذا التقرير؟ لا يمكن التراجع عن ذلك.</string>
+    <string name="dialog_edit_hours_title">تعديل ساعات الإنتاج</string>
+    <string name="report_hours_format">%sس</string>
+    <string name="report_description_suffix">...</string>
+
+    <string name="screen_standup_title">اجتماع الوقوف اليومي</string>
+    <string name="label_expand">توسيع</string>
+
+    <!-- ── Role display names ─────────────────────────────────────────────── -->
+    <string name="role_owner">المالك</string>
+    <string name="role_team_lead">قائد الفريق</string>
+    <string name="role_team_member">عضو الفريق</string>
+
+    <!-- ── Common ─────────────────────────────────────────────────────────── -->
+    <string name="ok">موافق</string>
+    <string name="close">إغلاق</string>
+    <string name="save">حفظ</string>
+    <string name="delete">حذف</string>
+    <string name="submit">إرسال</string>
+    <string name="arrow">سهم</string>
+    <string name="icon_description">أيقونة</string>
+    <string name="loading">جارٍ التحميل…</string>
+    <string name="expand">توسيع</string>
+    <string name="collapse">طي</string>
+
+    <!-- ── Navigation ─────────────────────────────────────────────────────── -->
+    <string name="home">الرئيسية</string>
+    <string name="users">المستخدمون</string>
+    <string name="reports">التقارير</string>
+    <string name="settings">الإعدادات</string>
+    <string name="team_member">عضو الفريق</string>
+    <string name="title_home">الرئيسية</string>
+    <string name="title_reports">التقارير</string>
+    <string name="title_analytics">التحليلات</string>
+    <string name="title_settings">الإعدادات</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_users">المستخدمون</string>
+    <string name="nav_reports">التقارير</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- ── Errors ─────────────────────────────────────────────────────────── -->
+    <string name="error_loading_data">فشل تحميل البيانات</string>
+    <string name="error_network">خطأ في الشبكة. تحقق من اتصالك</string>
+    <string name="error_server">خطأ في الخادم. حاول مرة أخرى لاحقاً</string>
+    <string name="error_unauthorized">غير مصرح. يرجى تسجيل الدخول مجدداً</string>
+    <string name="error_user_not_found">المستخدم غير موجود</string>
+    <string name="error_report_not_found">التقرير غير موجود</string>
+    <string name="error_field_required">هذا الحقل مطلوب</string>
+    <string name="error_invalid_email">يرجى إدخال عنوان بريد إلكتروني صالح</string>
+
+    <string name="err_loading">فشل تحميل البيانات</string>
+    <string name="err_network">خطأ في الشبكة. تحقق من اتصالك</string>
+    <string name="err_server">خطأ في الخادم. حاول مرة أخرى لاحقاً</string>
+    <string name="err_user_not_found">المستخدم غير موجود</string>
+    <string name="err_report_not_found">التقرير غير موجود</string>
+    <string name="err_field_required">هذا الحقل مطلوب</string>
+    <string name="err_hours_invalid">يرجى إدخال رقم صالح</string>
+    <string name="err_hours_negative">لا يمكن أن تكون الساعات سالبة</string>
+    <string name="err_hours_exceed">لا يمكن أن تتجاوز الساعات 24</string>
+    <string name="err_hours_required">الساعات مطلوبة</string>
+    <string name="err_name_empty">لا يمكن أن يكون الاسم فارغاً</string>
+    <string name="err_name_short">يجب أن يكون الاسم حرفين على الأقل</string>
+    <string name="err_name_long">يجب أن يكون الاسم أقل من 50 حرفاً</string>
+    <string name="err_no_permission">ليس لديك صلاحية للقيام بهذا الإجراء</string>
+    <string name="err_select_role">يرجى اختيار دور أولاً</string>
+    <string name="err_no_changes">لا توجد تغييرات للحفظ</string>
+    <string name="err_org_required">اسم المؤسسة مطلوب</string>
+    <string name="err_org_short">يجب أن يكون اسم المؤسسة 3 أحرف على الأقل</string>
+    <string name="err_org_long">اسم المؤسسة طويل جداً (الحد الأقصى 50 حرفاً)</string>
+    <string name="err_org_chars">يُسمح فقط بالحروف والأرقام والمسافات والشرطات</string>
+    <string name="err_name_required">اسمك مطلوب</string>
+    <string name="err_email_required">البريد الإلكتروني مطلوب</string>
+    <string name="err_email_invalid">يرجى إدخال عنوان بريد إلكتروني صالح</string>
+    <string name="err_email_long">البريد الإلكتروني طويل جداً</string>
+    <string name="err_password_required">كلمة المرور مطلوبة</string>
+    <string name="err_password_short">يجب أن تكون كلمة المرور 6 أحرف على الأقل</string>
+    <string name="err_password_long">كلمة المرور طويلة جداً (الحد الأقصى 50 حرفاً)</string>
+    <string name="err_password_uppercase">يجب أن تحتوي كلمة المرور على حرف كبير واحد على الأقل</string>
+    <string name="err_password_lowercase">يجب أن تحتوي كلمة المرور على حرف صغير واحد على الأقل</string>
+    <string name="err_password_number">يجب أن تحتوي كلمة المرور على رقم واحد على الأقل</string>
+    <string name="err_password_spaces">لا يمكن أن تحتوي كلمة المرور على مسافات</string>
+    <string name="err_confirm_password_required">يرجى تأكيد كلمة المرور</string>
+    <string name="err_passwords_mismatch">كلمتا المرور غير متطابقتين</string>
+    <string name="err_terms">يرجى الموافقة على شروط الخدمة وسياسة الخصوصية</string>
+    <string name="err_otp_incomplete">يرجى إدخال رمز OTP الكامل</string>
+    <string name="err_invalid_credentials">البريد الإلكتروني أو كلمة المرور غير صحيحة</string>
+    <string name="err_timeout">انتهت مهلة الاتصال. حاول مرة أخرى</string>
+    <string name="err_email_not_found">البريد الإلكتروني غير موجود. تحقق وحاول مجدداً</string>
+    <string name="err_invalid_otp">رمز OTP غير صالح أو منتهي الصلاحية. اطلب رمزاً جديداً</string>
+    <string name="err_otp_not_found">خطأ: لم يُعثر على رمز OTP</string>
+
+    <!-- ── API Error Handler ───────────────────────────────────────────────── -->
+    <string name="error_400">طلب غير صالح. يرجى التحقق من المدخلات</string>
+    <string name="error_401">بيانات اعتماد غير صالحة. تحقق من بريدك وكلمة مرورك</string>
+    <string name="error_403">ليس لديك صلاحية للقيام بهذا الإجراء</string>
+    <string name="error_404">المورد المطلوب غير موجود</string>
+    <string name="error_409">يتعارض هذا الإجراء مع بيانات موجودة</string>
+    <string name="error_422">بيانات غير صالحة</string>
+    <string name="error_429">طلبات كثيرة جداً. حاول مرة أخرى لاحقاً</string>
+    <string name="error_500">خطأ في الخادم. حاول مرة أخرى لاحقاً</string>
+    <string name="error_503">الخدمة غير متاحة مؤقتاً. حاول مرة أخرى لاحقاً</string>
+    <string name="error_504">انتهت مهلة الطلب. تحقق من اتصالك</string>
+    <string name="error_unknown_occurred">حدث خطأ غير معروف</string>
+    <string name="error_occurred">حدث خطأ</string>
+    <string name="error_no_internet">لا يوجد اتصال بالإنترنت</string>
+    <string name="error_timeout">انتهت مهلة الاتصال</string>
+
+    <!-- ── Success messages ───────────────────────────────────────────────── -->
+    <string name="success_report_submitted">تم إرسال التقرير بنجاح</string>
+    <string name="success_report_updated">تم تحديث التقرير بنجاح</string>
+    <string name="success_saved">تم الحفظ بنجاح</string>
+    <string name="success_role_updated">تم تحديث الدور بنجاح</string>
+    <string name="success_user_removed">تمت إزالة المستخدم بنجاح</string>
+    <string name="success_hours_updated">تم تحديث الساعات بنجاح</string>
+    <string name="success_report_deleted">تم حذف التقرير</string>
+    <string name="success_user_created">تم إنشاء المستخدم بنجاح</string>
+    <string name="success_name_updated">تم تحديث الاسم بنجاح</string>
+    <string name="success_logged_out">تم تسجيل الخروج بنجاح</string>
+    <string name="success_account_deleted">تم حذف الحساب بنجاح</string>
+
+    <!-- Toast messages -->
+    <string name="toast_reg_success">تم التسجيل بنجاح! يرجى تسجيل الدخول.</string>
+    <string name="toast_welcome_format">مرحباً بعودتك، %s!</string>
+    <string name="toast_otp_sent_format">تم إرسال رمز OTP! الرمز: %s</string>
+    <string name="toast_reset_link_sent">تم إرسال رابط الإعادة!</string>
+    <string name="toast_otp_verified">تم التحقق من رمز OTP!</string>
+    <string name="toast_password_reset_success">تمت إعادة تعيين كلمة المرور بنجاح!</string>
+    <string name="toast_submit_success">تم إرسال التقرير بنجاح!</string>
+
+    <!-- ── Auth loading states ────────────────────────────────────────────── -->
+    <string name="btn_signing_in">جارٍ تسجيل الدخول…</string>
+    <string name="btn_creating">جارٍ الإنشاء…</string>
+    <string name="btn_sending">جارٍ الإرسال…</string>
+    <string name="btn_verifying">جارٍ التحقق…</string>
+    <string name="btn_resetting">جارٍ الإعادة…</string>
+    <string name="btn_submitting">جارٍ الإرسال…</string>
+    <string name="btn_deleting">جارٍ الحذف…</string>
+    <string name="btn_logging_out">جارٍ تسجيل الخروج…</string>
+
+    <!-- Forgot password additional -->
+    <string name="resend_in_format">إعادة إرسال الرمز خلال %d ثانية</string>
+    <string name="btn_resend">إعادة إرسال</string>
+    <string name="btn_verify_code">التحقق من الرمز</string>
+
+    <!-- Settings dialogs -->
+    <string name="dialog_logout_title">تسجيل الخروج</string>
+    <string name="dialog_logout_msg">هل أنت متأكد من تسجيل الخروج؟</string>
+    <string name="dialog_delete_account_title">حذف الحساب</string>
+    <string name="dialog_delete_account_msg">هل أنت متأكد من حذف حسابك؟ لا يمكن التراجع عن هذا الإجراء وستُحذف جميع بياناتك نهائياً.</string>
+    <string name="dialog_delete_account_typed_msg">سيؤدي هذا إلى حذف مؤسستك وجميع البيانات نهائياً بما في ذلك كل المستخدمين والتقارير. لا يمكن التراجع عن هذا الإجراء.\n\nأدخل DELETE للتأكيد.</string>
+    <string name="hint_type_delete_to_confirm">أدخل "DELETE" للتأكيد</string>
+
+    <!-- Misc -->
+    <string name="help_coming_soon">المساعدة والدعم — قريباً</string>
+    <string name="success_logged_out_fallback">تم تسجيل الخروج</string>
+    <string name="no_permission_to_remove_user">ليس لديك صلاحية لإزالة هذا المستخدم</string>
+    <string name="role_cannot_be_empty">لا يمكن أن يكون الدور فارغاً</string>
+    <string name="invalid_user_id">معرّف المستخدم غير صالح</string>
+    <string name="failed_to_delete_account">فشل حذف الحساب</string>
+    <string name="logout_failed">فشل تسجيل الخروج</string>
+    <string name="unknown_error">خطأ غير معروف</string>
+
+    <!-- Auth Repository -->
+    <string name="empty_response_from_server">استجابة فارغة من الخادم</string>
+    <string name="network_error_check_connection">خطأ في الشبكة. تحقق من اتصالك بالإنترنت</string>
+    <string name="server_error_try_again_later">خطأ في الخادم. حاول مرة أخرى لاحقاً</string>
+    <string name="unexpected_error_occurred">حدث خطأ غير متوقع</string>
+    <string name="failed_to_save_authentication_data">فشل حفظ بيانات المصادقة</string>
+    <string name="password_reset_email_sent">تم إرسال بريد إعادة التعيين</string>
+    <string name="invalid_server_response">استجابة غير صالحة من الخادم</string>
+    <string name="otp_verified">تم التحقق من رمز OTP</string>
+    <string name="error_occurred_try_again">حدث خطأ. حاول مرة أخرى</string>
+    <string name="password_reset_successfully">تمت إعادة تعيين كلمة المرور بنجاح</string>
+    <string name="logged_out_successfully">تم تسجيل الخروج بنجاح</string>
+    <string name="account_deleted_successfully">تم حذف الحساب بنجاح</string>
+
+    <!-- Validation -->
+    <string name="email_too_long">البريد الإلكتروني طويل جداً</string>
+    <string name="password_too_long">كلمة المرور طويلة جداً</string>
+    <string name="password_must_contain_number">يجب أن تحتوي كلمة المرور على رقم واحد على الأقل</string>
+    <string name="password_must_contain_letter">يجب أن تحتوي كلمة المرور على حرف واحد على الأقل</string>
+    <string name="name_too_long">الاسم طويل جداً</string>
+    <string name="name_letters_only">يجب أن يحتوي الاسم على حروف فقط</string>
+    <string name="organization_name_too_long">اسم المؤسسة طويل جداً</string>
+    <string name="otp_cannot_be_empty">لا يمكن أن يكون رمز OTP فارغاً</string>
+    <string name="otp_length_required">يجب أن يكون رمز OTP %d أرقام</string>
+    <string name="otp_digits_only">يجب أن يحتوي رمز OTP على أرقام فقط</string>
+    <string name="please_confirm_your_password">يرجى تأكيد كلمة مرورك</string>
+    <string name="passwords_do_not_match">كلمتا المرور غير متطابقتين</string>
+    <string name="name_min_length">يجب أن يكون الاسم حرفين على الأقل</string>
+    <string name="organization_name_min_length">يجب أن يكون اسم المؤسسة حرفين على الأقل</string>
+    <string name="password_must_contain_letters_and_numbers">يجب أن تحتوي كلمة المرور على حروف وأرقام</string>
+
+    <!-- User Details missing -->
+    <string name="label_role">الدور</string>
+    <string name="label_joined">تاريخ الانضمام</string>
+    <string name="hint_select_role">اختر الدور…</string>
+    <string name="label_recent_activity_section">النشاط الأخير</string>
+    <string name="hint_search_name">البحث بالاسم…</string>
+    <string name="team_reports_title">تقارير الفريق</string>
+    <string name="team_reports_subtitle">جميع تقارير المؤسسة</string>
+    <string name="btn_save_role">حفظ الدور</string>
+    <string name="btn_remove_user">إزالة المستخدم</string>
+
+    <!-- Misc numbers/formats (kept as-is) -->
+    <string name="enter_hours_between_0_and_24">أدخل ساعات بين 0 و24</string>
+    <string name="productive_hours_is_required">ساعات الإنتاج مطلوبة</string>
+    <string name="please_enter_a_valid_number">يرجى إدخال رقم صالح</string>
+    <string name="hours_cannot_be_negative">لا يمكن أن تكون الساعات سالبة</string>
+    <string name="hours_cannot_exceed_24">لا يمكن أن تتجاوز الساعات 24</string>
+    <string name="this_field_is_required">هذا الحقل مطلوب</string>
+    <string name="please_provide_at_least_10_characters">يرجى تقديم 10 أحرف على الأقل</string>
+    <string name="maximum_500_characters_allowed">الحد الأقصى 500 حرف</string>
+    <string name="name_cannot_be_empty">لا يمكن أن يكون الاسم فارغاً</string>
+    <string name="organization_name_cannot_be_empty">لا يمكن أن يكون اسم المؤسسة فارغاً</string>
+    <string name="password_min_length">يجب أن تكون كلمة المرور 6 أحرف على الأقل</string>
+    <string name="flow_error_occurred">حدث خطأ. حاول مرة أخرى.</string>
+    <string name="registration_success">تم التسجيل بنجاح! يرجى تسجيل الدخول.</string>
+    <string name="registration_failed">فشل التسجيل. حاول مرة أخرى.</string>
+
+    <!-- Dashboard additional -->
+    <string name="label_org_insights">رؤى المؤسسة</string>
+    <string name="label_avg_daily_reports">متوسط التقارير اليومية</string>
+    <string name="label_trainees">أعضاء الفريق</string>
+    <string name="label_team_leads_card">قادة الفريق</string>
+    <string name="screen_recent_activity">النشاط الأخير</string>
+    <string name="empty_activity_msg">لا يوجد نشاط حديث</string>
+
+    <!-- ── Content Descriptions (accessibility) ─────────────────────────── -->
+    <string name="cd_back">رجوع</string>
+    <string name="cd_search">بحث</string>
+    <string name="cd_expand">توسيع القسم</string>
+    <string name="cd_delete">حذف</string>
+    <string name="cd_avatar">صورة المستخدم</string>
+
+    <!-- Also ensure these related strings exist -->
+    <string name="friday_march_6_2026">الجمعة، 6 مارس 2026</string>
+    <string name="eeee_mmmm_d_yyyy">EEEE، d MMMM yyyy</string>
+    <string name="yyyy_mm_dd">yyyy-MM-dd</string>
+    <string name="full_time_capital">FULL_TIME</string>
+    <string name="part_time_capital">PART_TIME</string>
+    <string name="contract_capital">CONTRACT</string>
+    <string name="office_capital">OFFICE</string>
+    <string name="remote_capital">REMOTE</string>
+    <string name="hybrid_capital">HYBRID</string>
+    <string name="techcorp_owner_dashboard">TechCorp • لوحة تحكم المالك</string>
+    <string name="_24">24</string>
+    <string name="_3_this_week">+3 هذا الأسبوع</string>
+    <string name="_5">5</string>
+    <string name="_1_this_month">+1 هذا الشهر</string>
+    <string name="_18">18</string>
+    <string name="_2_this_week">+2 هذا الأسبوع</string>
+    <string name="_16_24">16/24</string>
+    <string name="_67_completion">67% إكمال</string>
+    <string name="_18_5">18.5</string>
+    <string name="_12">+12%</string>
+    <string name="_15_users">15 مستخدم</string>
+    <string name="_1f">%.1f</string>
+    <string name="_0">+0%</string>
+    <string name="users_small">%1$d مستخدم</string>
+    <string name="team_lead_added">تمت إضافة قائد فريق</string>
+    <string name="report_submitted">تم إرسال التقرير</string>
+    <string name="organization_joined">تم الانضمام إلى المؤسسة</string>
+    <string name="profile_updated">تم تحديث الملف الشخصي</string>
+    <string name="trainee_added">تمت إضافة متدرب</string>
+    <string name="not_found">غير موجود</string>
+    <string name="network">شبكة</string>
+    <string name="timeout">انتهاء المهلة</string>
+    <string name="no_otp_key_found_please_request_a_new_code">لم يتم العثور على مفتاح OTP. الرجاء طلب رمز جديد.</string>
+    <string name="email_cannot_be_empty">البريد الإلكتروني لا يمكن أن يكون فارغاً</string>
+    <string name="invalid_email_format">صيغة البريد الإلكتروني غير صحيحة</string>
+    <string name="otp">رمز التحقق</string>
+    <string name="a_z_capital">.*[A-Z].*</string>
+    <string name="a_z">.*[a-z].*</string>
+    <string name="d">.*\\d.*</string>
+    <string name="invalid">غير صالح</string>
+    <string name="expired">منتهي الصلاحية</string>
+    <string name="loginfragment">شاشة تسجيل الدخول</string>
+    <string name="save_user_data_error">خطأ في حفظ بيانات المستخدم</string>
+    <string name="credentials">بيانات الدخول</string>
+    <string name="password_cannot_be_empty">كلمة المرور لا يمكن أن تكون فارغة</string>
+    <string name="hello_mike_chen">مرحباً، مايك تشين!</string>
+    <string name="today_tuesday_feb_3_techcorp_solutions">اليوم، الثلاثاء، 3 فبراير • TechCorp Solutions</string>
+    <string name="_7_day_streak">سلسلة 7 أيام!</string>
+    <string name="keep_going_3_more_days_until_your_weekly_goal">استمر! 3 أيام متبقية حتى هدفك الأسبوعي</string>
+    <string name="_4_7_days">4/7 أيام</string>
+    <string name="hour">⏱️</string>
+    <string name="_22_5h">22.5 ساعة</string>
+    <string name="rocket">🚀</string>
+    <string name="activity_level">مستوى النشاط</string>
+    <string name="highly_active">نشط جداً</string>
+    <string name="submit_today_s_report">إرسال تقرير اليوم</string>
+    <string name="recent_updates">آخر التحديثات</string>
+    <string name="submitted">تم الإرسال</string>
+    <string name="wednesday_january_14_2025">الأربعاء، 14 يناير 2025</string>
+    <string name="submitted_at_7_45_pm">تم الإرسال في 7:45 مساءً</string>
+    <string name="team_meeting_code_review_bug_fixes_productive_hours_6_0">اجتماع الفريق، مراجعة الكود، إصلاح الأخطاء. ساعات الإنتاج: 6.0...</string>
+    <string name="view_full_report">عرض التقرير كاملاً →</string>
+    <string name="report_id">معرف التقرير</string>
+    <string name="_1f_s">%.1f%s</string>
+    <string name="eeee_mmm_d">EEEE، d MMM</string>
+    <string name="h_mm_a">h:mm a</string>
+    <string name="report_source">مصدر التقرير</string>
+    <string name="my_reports_capital">MY_REPORTS</string>
+    <string name="failed_to_load_reports">فشل تحميل التقارير</string>
+    <string name="a_za_z0_9_s">^[a-zA-Z0-9\\s-]+$</string>
+    <string name="a_za_z_s">^[a-zA-Z\\s]+$</string>
+    <string name="duplicate">مكرر</string>
+
+    <!-- Additional Registration UI Strings -->
+    <string name="full_name">الاسم الكامل</string>
+    <string name="organization_name">اسم المؤسسة</string>
+    <string name="email_address">البريد الإلكتروني</string>
+    <string name="password">كلمة المرور</string>
+    <string name="register_button">تسجيل</string>
+    <string name="login_here">تسجيل الدخول</string>
+    <string name="standup">اجتماع الوقوف</string>
+    <string name="reason_for_missing">سبب الغياب:</string>
+    <string name="any_blocks_optional">هل هناك عقبات؟ (اختياري)</string>
+    <string name="describe_your_completed_tasks">صف المهام التي أنجزتها...</string>
+    <string name="describe_your_planned_work">صف العمل المخطط له...</string>
+    <string name="any_obstacles_blockers">أي عقبات أو موانع...</string>
+    <string name="e_g_6_5">مثال: 6.5</string>
+    <string name="team_member_capital">TEAM_MEMBER</string>
+    <string name="team_reports_capital">TEAM_REPORTS</string>
+    <string name="missed_capital">MISSED</string>
+    <string name="late_capital">LATE</string>
+    <string name="owner_capital">OWNER</string>
+    <string name="team_lead_capital">TEAM_LEAD</string>
+    <string name="mmm_d_yyyy_at_h_mm_a">d MMM yyyy \'الساعة\' h:mm a</string>
+
+    <!-- Report Details Validation Strings -->
+    <string name="hours_is_required">الساعات مطلوبة</string>
+    <string name="trainee_capital">متدرب</string>
+    <string name="alex_martinez">أليكس مارتينيز</string>
+    <string name="owner_company_com">owner@company.com</string>
+    <string name="techcorp_solutions">TechCorp Solutions</string>
+    <string name="_00">00</string>
+    <string name="pm">مساءً</string>
+    <string name="_02d">%02d</string>
+    <string name="am">صباحاً</string>
+    <string name="_02d_02d_s">%02d:%02d %s</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_today">اليوم</string>
+    <string name="filter_week">هذا الأسبوع</string>
+    <string name="filter_month">هذا الشهر</string>
+
+    <!-- Settings Strings -->
+    <string name="jan_15_2025">15 يناير 2025</string>
+    <string name="user_id">معرف المستخدم</string>
+    <string name="user_name">اسم المستخدم</string>
+    <string name="user_email">البريد الإلكتروني</string>
+    <string name="user_role">دور المستخدم</string>
+    <string name="help_amp_support"><![CDATA[المساعدة والدعم]]></string>
+    <string name="if_you_are_experiencing_any_issues_please_let_us_know_we_will_try_to_solve_them_as_soon_as_possible">إذا كنت تواجه أي مشكلة، يرجى إخبارنا. سنحاول حلها في أقرب وقت ممكن.</string>
+    <string name="title">العنوان</string>
+    <string name="explain_the_problem">اشرح المشكلة</string>
+    <string name="you_can_contact_us_on_this_number">يمكنك الاتصال بنا على هذا الرقم</string>
+    <string name="_0712345678">٠٧١٢٣٤٥٦٧٨</string>
+    <string name="add_you_grievance_title_here">أضف عنوان الشكوى هنا</string>
+    <string name="type_your_query_here">اكتب استفسارك هنا</string>
+    <string name="sarah_smith_was_added_as_team_lead">تمت إضافة سارة سميث كقائد فريق</string>
+    <string name="_2_hours_ago">منذ ساعتين</string>
+    <string name="mike_chen">مايك تشين</string>
+    <string name="trainee">متدرب</string>
+    <string name="november_2_2025">2 نوفمبر 2025</string>
+    <string name="_8_45_pm">8:45 مساءً</string>
+    <string name="completed_the_new_dashboard_ui_components_fixed_responsive_layout_issues">أكملت مكونات واجهة المستخدم الجديدة للوحة التحكم، أصلحت مشكلات التخطيط المتجاوب...</string>
+    <string name="_7_5h">7.5 ساعة</string>
+    <string name="a">أ</string>
+    <string name="ahmed_al_rashid">أحمد الراشد</string>
+    <string name="ahmed_company_com">ahmed@company.com</string>
+
+    <!-- Dashboard Repository Strings -->
+    <string name="empty_dashboard_response">استجابة لوحة المعلومات فارغة</string>
+    <string name="unexpected_error_occurred_with_message">حدث خطأ غير متوقع: %s</string>
+
+    <!-- Dashboard UI Strings -->
+    <string name="dashboard_title">لوحة المعلومات</string>
+    <string name="total_reports">إجمالي التقارير</string>
+    <string name="average_productive_hours">متوسط ساعات الإنتاج</string>
+    <string name="current_streak">السلسلة الحالية</string>
+    <string name="completion_rate">نسبة الإكمال</string>
+    <string name="benchmark_title">معاييرك</string>
+    <string name="recent_activity">النشاط الأخير</string>
+    <string name="no_recent_activity">لا يوجد نشاط حديث</string>
+    <string name="hours_updated">تم تحديث الساعات</string>
+    <string name="role_updated">تم تحديث الدور</string>
+    <string name="user_added">تمت إضافة المستخدم</string>
+    <string name="user_removed">تمت إزالة المستخدم</string>
+
+    <!-- Report Repository Strings -->
+    <string name="empty_response">استجابة فارغة</string>
+
+    <!-- Use Case Strings -->
+    <string name="profile_data_is_null">بيانات الملف الشخصي فارغة</string>
+    <string name="users_data_is_null">بيانات المستخدمين فارغة</string>
+
+    <!-- Date Format Strings -->
+    <string name="eeee_mmm_d_yyyy">EEEE، d MMM yyyy</string>
+    <string name="reportselectiondialog">ReportSelectionDialog</string>
+
+    <!-- Reports Adapters -->
+    <string name="ellipsis">...</string>
+    <string name="date_format_pattern">EEEE، d MMM yyyy</string>
+
+    <!-- Reports Container -->
+    <string name="default_role">TEAM_MEMBER</string>
+    <string name="role_trainee">متدرب</string>
+    <string name="report_selection_dialog_tag">ReportSelectionDialog</string>
+
+    <string name="you">أنت</string>
+    <string name="users_with_streaks">%d من %d (%d%%)</string>
+
+    <!-- Extension Error Strings -->
+    <string name="mmm_dd_yyyy">MMM dd، yyyy</string>
+    <string name="mmm_dd_yyyy_hh_mm">MMM dd، yyyy HH:mm</string>
+    <string name="share_via">مشاركة عبر</string>
+    <string name="copied_text">نص تم نسخه</string>
+    <string name="text_plain">نص عادي</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+
+    <string name="activity_team_lead_added">تمت إضافة قائد فريق جديد</string>
+    <string name="activity_report_submitted">تم إرسال تقرير يومي</string>
+    <string name="activity_org_joined">انضم مستخدم إلى المؤسسة</string>
+    <string name="activity_profile_updated">تم تحديث ملف شخصي</string>
+    <string name="activity_trainee_added">تمت إضافة عضو فريق جديد</string>
+    <string name="activity_user_added">تمت إضافة مستخدم جديد</string>
+    <string name="activity_user_deleted">تمت إزالة مستخدم</string>
+    <string name="activity_role_changed">تم تغيير دور مستخدم</string>
+    <string name="activity_report_updated">تم تحديث تقرير يومي</string>
+
+    <string name="error_name_too_long">لا يمكن أن يتجاوز الاسم 70 حرفاً</string>
+    <string name="error_email_too_long">لا يمكن أن يتجاوز البريد الإلكتروني 70 حرفاً</string>
+    <string name="error_name_invalid_chars">يجب أن يحتوي الاسم على حروف ومسافات و . , @ # &amp; فقط</string>
+    <string name="error_name_too_short">يجب أن يكون الاسم حرفين على الأقل</string>
+    <string name="no_users_found">لم يتم العثور على مستخدمين</string>
+
+    <string name="error_min_20_chars">مطلوب 20 حرفاً على الأقل</string>
+    <string name="helper_min_20_chars">20 حرفاً على الأقل</string>
+    <string name="error_missed_reason_required">يرجى تقديم سبب للغياب عن اجتماع الوقوف</string>
+    <string name="error_missed_reason_too_short">يجب أن يكون السبب 10 أحرف على الأقل</string>
+
+    <string name="help_support_title">المساعدة والدعم</string>
+    <string name="help_support_subtitle">اذكر اسم الصفحة وما الذي حدث.</string>
+    <string name="hint_issue_title">عنوان المشكلة</string>
+    <string name="hint_issue_message">صف مشكلتك بالتفصيل…</string>
+    <string name="btn_send">إرسال الرسالة</string>
+    <string name="success_message_sent">تم إرسال رسالتك بنجاح</string>
+    <string name="error_message_too_short">يجب أن تكون الرسالة 20 حرفاً على الأقل</string>
+
+    <string name="dialog_delete_owner_account_msg">سيتم حذف حسابك. ستبقى المؤسسة وجميع المستخدمين الآخرين. يجب أن يكون هناك مالك آخر على الأقل قبل حذف حسابك.\n\nاكتب DELETE للتأكيد.</string>
+    <string name="hint_type_delete">اكتب DELETE للتأكيد</string>
+    <string name="error_no_other_owner">لا يمكن حذف الحساب. يرجى تعيين مالك آخر أولاً.</string>
+    <string name="error_max_owners_reached">تحتوي المؤسسة بالفعل على مالكَين. يرجى إزالة مالك أولاً.</string>
+    <string name="error_cannot_delete_self_owner_flow">لا يمكنك إزالة حساب المالك الخاص بك من هذه الشاشة.</string>
+
+    <!-- ── Absent Report ─────────────────────────────────────────────────── -->
+    <string name="mark_as_absent">تسجيل الغياب</string>
+    <string name="absent_description">تخطَّ حقول العمل وسجّل غيابك</string>
+    <string name="absent_reason_label">سبب الغياب</string>
+    <string name="absent_reason_hint">لماذا أنت غائب اليوم؟</string>
+    <string name="no_absent_reason">لم يُقدَّم سبب</string>
+    <string name="absent_reason_prefix">غائب – </string>
+    <string name="badge_absent">🚫 غائب</string>
+
+    <!-- ── Private Report ────────────────────────────────────────────────── -->
+    <string name="private_report_label">تقرير خاص</string>
+    <string name="private_report_description">يمكن للمالك وقائد الفريق فقط مشاهدة هذا التقرير</string>
+    <string name="badge_private">🔒 خاص</string>
+
+    <!-- ── Schedule Type ─────────────────────────────────────────────────── -->
+    <string name="flexible">مرن</string>
+
+    <!-- ── Team Lead Assignment ───────────────────────────────────────────── -->
+    <string name="assign_team_lead_label">تعيين إلى قائد فريق (اختياري)</string>
+    <string name="no_team_lead_selected">لم يُحدَّد قائد فريق</string>
+
+    <!-- ── Added By ───────────────────────────────────────────────────────── -->
+    <string name="added_by_format">أضافه %s</string>
+</resources>

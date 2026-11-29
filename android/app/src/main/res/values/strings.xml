@@ -1,0 +1,933 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StandupTrack</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- ── Splash ─────────────────────────────────────────────────────────── -->
+    <string name="track_your_daily_progress">Track Your Daily Progress</string>
+    <string name="stay_accountable_and_build_productive_habits_with_daily_stand_ups">Stay accountable and build productive habits with daily stand-ups</string>
+    <string name="next">Next</string>
+    <string name="skip">Skip</string>
+    <string name="rocket_icon">Rocket icon</string>
+    <string name="daily_reminders">Daily Reminders</string>
+    <string name="get_notified_to_submit_your_daily_report_and_maintain_your_streak">Get notified to submit your daily report and maintain your streak</string>
+    <string name="back">Back</string>
+    <string name="bell_icon">Bell icon</string>
+    <string name="earn_rewards">Earn Rewards</string>
+    <string name="compete_on_the_leaderboard_and_showcase_your_consistency">Compete on the leaderboard and showcase your consistency</string>
+    <string name="get_started">Get Started</string>
+    <string name="trophy_icon">Trophy icon</string>
+
+    <!-- Splash alternate names -->
+    <string name="btn_next">Next</string>
+    <string name="btn_skip">Skip</string>
+    <string name="btn_get_started">Get Started</string>
+    <string name="btn_back">Back</string>
+
+    <!-- ── Notification ───────────────────────────────────────────────────── -->
+    <string name="dont_miss_updates">Don\'t Miss Updates</string>
+    <string name="enable_notifications_to_receive_daily_reminders_and_progress_updates">Enable notifications to receive daily reminders and progress updates</string>
+    <string name="enable_notifications">Enable Notifications</string>
+    <string name="maybe_later">Maybe Later</string>
+    <string name="notification_bell_icon">Notification bell icon</string>
+
+    <!-- Notification alternate names -->
+    <string name="notif_title">Don\'t Miss Updates</string>
+    <string name="notif_desc">Enable notifications to receive daily reminders and progress updates</string>
+    <string name="btn_enable_notifications">Enable Notifications</string>
+    <string name="btn_maybe_later">Maybe Later</string>
+
+    <!-- ── Login ──────────────────────────────────────────────────────────── -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="sign_in_to_your_organization_account">Sign in to your organization account</string>
+    <string name="your_work_email">Your work email</string>
+    <string name="your_name">Your Name</string>
+    <string name="your_password">Your password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_an_account">Don\'t have an account?</string>
+    <string name="app_logo">App logo</string>
+    <string name="owner_icon">Owner icon</string>
+    <string name="team_lead_icon">Team lead icon</string>
+    <string name="trainee_icon">Team member icon</string>
+
+    <!-- Login alternate names (used in layouts) -->
+    <string name="login_title">Welcome Back!</string>
+    <string name="login_subtitle">Sign in to your organisation account</string>
+    <string name="hint_email">Work email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="link_forgot_password">Forgot Password?</string>
+    <string name="link_no_account">Don\'t have an account?</string>
+
+    <!-- ── Forgot Password ────────────────────────────────────────────────── -->
+    <string name="reset_your_password">Reset Your Password</string>
+    <string name="enter_your_company_email_for_reset_instructions">Enter your company email for reset instructions</string>
+    <string name="your_company_email">Your company email</string>
+    <string name="send_reset_link">Send Reset Link</string>
+    <string name="remember_your_password">Remember your password?</string>
+    <string name="back_to_sign_in">Back to Sign In</string>
+    <string name="check_your_email">Check Your Email</string>
+    <string name="verification_description">We sent a verification code to</string>
+    <string name="default_email">example@email.com</string>
+    <string name="didnt_receive_code">Didn\'t receive code?</string>
+    <string name="resend_timer">Resend in 47s</string>
+    <string name="verify_code">Verify Code</string>
+    <string name="email_icon">Email icon</string>
+    <string name="create_new_password">Create New Password</string>
+    <string name="enter_new_password_below">Enter your new password below</string>
+    <string name="new_password">New password</string>
+    <string name="confirm_new_password">Confirm new password</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="password_updated">Password Updated!</string>
+    <string name="password_reset_success_message">Your password has been successfully reset</string>
+    <string name="continue_to_sign_in">Continue to Sign In</string>
+    <string name="success_icon">Success icon</string>
+
+    <!-- Forgot Password alternate names -->
+    <string name="forgot_title">Reset Your Password</string>
+    <string name="forgot_subtitle">Enter your company email for reset instructions</string>
+    <string name="btn_send_reset">Send Reset Link</string>
+    <string name="link_back_to_login">Back to Sign In</string>
+    <string name="verify_title">Check Your Email</string>
+    <string name="verify_subtitle">We sent a verification code to</string>
+    <string name="btn_verify">Verify Code</string>
+    <string name="link_resend">Didn\'t receive code?</string>
+    <string name="new_password_title">Create New Password</string>
+    <string name="new_password_subtitle">Enter your new password below</string>
+    <string name="hint_new_password">New password</string>
+    <string name="hint_confirm_new_password">Confirm new password</string>
+    <string name="btn_reset_password">Reset Password</string>
+    <string name="success_title">Password Updated!</string>
+    <string name="success_subtitle">Your password has been successfully reset</string>
+    <string name="btn_continue_sign_in">Continue to Sign In</string>
+
+    <!-- ── Register ───────────────────────────────────────────────────────── -->
+    <string name="app_name_standup">StandUpTrack</string>
+    <string name="create_organization">Create Organization</string>
+    <string name="start_tracking_standups">Start tracking your team\'s stand-ups</string>
+    <string name="your_organization_name">Your organization name</string>
+    <string name="you_will_be_owner">You will be the owner of this organization</string>
+    <string name="create_password_hint">Create password (min 6 char)</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="agree_to_terms">I agree to the Terms of Service and Privacy Policy</string>
+    <string name="already_have_account">Already have an account? &lt;b&gt;Sign In Here&lt;/b&gt;</string>
+
+    <!-- Register alternate names -->
+    <string name="register_title">Create Organisation</string>
+    <string name="register_subtitle">Start tracking your team\'s stand-ups</string>
+    <string name="hint_org_name">Organisation name</string>
+    <string name="hint_your_name">Your name</string>
+    <string name="hint_create_password">Password (min 6 characters)</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="label_owner_notice">You will be the owner of this organisation</string>
+    <string name="label_agree_terms">I agree to the Terms of Service and Privacy Policy</string>
+    <string name="link_have_account">Already have an account? Sign In</string>
+    <string name="btn_create_org">Create Organisation</string>
+    <string name="link_sign_in">Sign In</string>
+
+    <!-- ── Settings ───────────────────────────────────────────────────────── -->
+    <string name="profile_and_settings">Profile &amp; Settings</string>
+    <string name="manage_your_account_and_preferences">Manage your account and preferences</string>
+    <string name="profile_information">Profile Information</string>
+    <string name="edit">Edit</string>
+    <string name="profile_picture">Profile Picture</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="email_cannot_be_changed">Email cannot be changed</string>
+    <string name="organization">Organization</string>
+    <string name="your_role">Your Role</string>
+    <string name="notification_settings">Notification Settings</string>
+    <string name="get_notified_to_submit_your_daily_report">Get notified to submit your daily report</string>
+    <string name="reminder_time">Reminder Time</string>
+    <string name="app_preferences">App Preferences</string>
+    <string name="theme">Theme</string>
+    <string name="light">Light</string>
+    <string name="language">Language</string>
+    <string name="english">English</string>
+    <string name="account_actions">Account Actions</string>
+    <string name="help_and_support">Help &amp; Support</string>
+    <string name="danger_zone">Danger Zone</string>
+    <string name="irreversible_actions">Irreversible actions</string>
+    <string name="delete_account">Delete Account</string>
+    <string name="standuptrack_version">StandUpTrack v1.0.0</string>
+    <string name="log_out">Log Out</string>
+    <string name="clock_icon">Clock icon</string>
+    <string name="dropdown_icon">Dropdown icon</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="cancel">Cancel</string>
+    <string name="dark">Dark</string>
+    <string name="auto">Auto</string>
+    <string name="arabic">العربية</string>
+
+    <!-- Settings alternate names (used in layouts) -->
+    <string name="settings_title">Profile &amp; Settings</string>
+    <string name="settings_subtitle">Manage your account and preferences</string>
+    <string name="section_profile">Profile Information</string>
+    <string name="label_profile_picture">Profile Picture</string>
+    <string name="label_email_note">Email cannot be changed</string>
+    <string name="label_organisation">Organisation</string>
+    <string name="label_your_role">Your Role</string>
+    <string name="section_notifications">Notification Settings</string>
+    <string name="label_daily_reminders">Daily Reminders</string>
+    <string name="label_reminder_desc">Get notified to submit your daily report</string>
+    <string name="label_reminder_time">Reminder Time</string>
+    <string name="default_reminder_time">09:00 PM</string>
+    <string name="section_preferences">App Preferences</string>
+    <string name="label_theme">Theme</string>
+    <string name="label_language">Language</string>
+    <string name="option_light">Light</string>
+    <string name="option_dark">Dark</string>
+    <string name="option_auto">Auto</string>
+    <string name="option_english">English</string>
+    <string name="option_arabic">العربية</string>
+    <string name="section_account">Account Actions</string>
+    <string name="btn_help">Help &amp; Support</string>
+    <string name="section_danger">Danger Zone</string>
+    <string name="danger_desc">Irreversible actions</string>
+    <string name="btn_delete_account">Delete Account</string>
+    <string name="btn_logout">Log Out</string>
+    <string name="label_version">StandUpTrack v1.0.0</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_save_changes">Save Changes</string>
+
+    <!-- ── Dashboard ──────────────────────────────────────────────────────── -->
+    <string name="users_icon">Users icon</string>
+    <string name="leads_icon">Leads icon</string>
+    <string name="reports_icon">Reports icon</string>
+    <string name="trend_up">Trend up</string>
+    <string name="chart_icon">Chart icon</string>
+    <string name="growth_icon">Growth icon</string>
+    <string name="fire_icon">Fire icon</string>
+    <string name="add_user_icon">Add user icon</string>
+    <string name="search_icon">Search icon</string>
+    <string name="activity_icon">Activity icon</string>
+    <string name="view_all">View All</string>
+    <string name="back_button">Back</string>
+    <string name="no_activity">No activity</string>
+    <string name="owner_name">Owner name</string>
+
+    <!-- format strings for dynamic values -->
+    <string name="welcome_back_format">Welcome back, %s</string>
+    <string name="subtitle_owner_dashboard">%s • Owner Dashboard</string>
+    <string name="subtitle_team_lead_dashboard">%s • Team Lead Dashboard</string>
+    <string name="subtitle_dashboard">%s • Dashboard</string>
+    <string name="label_total_users">Total Users</string>
+    <string name="label_my_trainees">My Team Members</string>
+    <string name="label_my_progress">My Progress</string>
+    <string name="users_added_this_week">+%d this week</string>
+    <string name="team_leads_added_this_month">+%d this month</string>
+    <string name="trainees_added_this_week">+%d this week</string>
+    <string name="completion_percent">%d%% completion</string>
+
+    <!-- Dashboard alternate names -->
+    <string name="hello_format">Hello, %s! </string>
+    <string name="subtitle_owner">%s • Owner Dashboard</string>
+    <string name="subtitle_team_lead">%s • Team Lead Dashboard</string>
+    <string name="subtitle_member">%s • Dashboard</string>
+    <string name="today_format">Today, %s • %s</string>
+    <string name="label_team_leads">Team Leads</string>
+    <string name="label_team_members">Team Members</string>
+    <string name="label_my_team">My Team</string>
+    <string name="label_reports_today">Reports Today</string>
+    <string name="label_compliance">Compliance</string>
+    <string name="label_team_growth">Team Growth</string>
+    <string name="label_active_streaks">Active Streaks</string>
+    <string name="label_daily_avg">Daily Avg</string>
+    <string name="stat_users_this_week">+%d this week</string>
+    <string name="stat_this_month">+%d this month</string>
+    <string name="stat_completion">%d%% completion</string>
+    <string name="stat_of_users">%d of %d users (%d%%)</string>
+    <string name="stat_users">%d users</string>
+    <string name="stat_zero_users">0 users</string>
+    <string name="stat_growth_neutral">+0%%</string>
+    <string name="btn_view_all">View All</string>
+    <string name="btn_submit_report">Submit Today\'s Report</string>
+    <string name="label_recent_activity">Recent Activity</string>
+    <string name="empty_activity">No recent activity</string>
+
+    <!-- Placeholders for when user prefs are empty -->
+    <string name="user_placeholder">User</string>
+    <string name="organisation_placeholder">Organisation</string>
+    <string name="placeholder_user">User</string>
+    <string name="placeholder_org">Organisation</string>
+
+    <!-- Streak card -->
+    <string name="streak_title_format"> %d-Day Streak!</string>
+    <string name="streak_goal_format">%d/%d days</string>
+    <string name="streak_progress">Streak Progress</string>
+    <string name="streak_keep_going">Keep going! %d more %s until your weekly goal</string>
+    <string name="streak_day">day</string>
+    <string name="streak_days">days</string>
+    <string name="streak_goal_reached">Amazing! You\'ve reached your weekly goal! 🎉</string>
+    <string name="label_productive_hours">Productive Hours</string>
+    <string name="label_activity_level">Activity Level</string>
+    <string name="activity_level_highly_active">Highly Active</string>
+    <string name="activity_level_very_active">Very Active</string>
+    <string name="activity_level_active">Active</string>
+    <string name="activity_level_moderately_active">Moderately Active</string>
+    <string name="activity_level_low_activity">Low Activity</string>
+    <string name="activity_level_not_active">Not Active</string>
+    <string name="activity_level_no_data">No Data</string>
+    <string name="activity_level_unknown">Unknown</string>
+
+    <!-- Recent updates card -->
+    <string name="label_recent_updates">Recent Updates</string>
+    <string name="status_submitted"> Submitted</string>
+    <string name="link_view_report">View Full Report →</string>
+
+    <!-- ── User Management ────────────────────────────────────────────────── -->
+    <string name="user_details">User Details</string>
+    <string name="view_and_manage_user_information">View and manage user information</string>
+    <string name="role">Role</string>
+    <string name="joined">Joined</string>
+    <string name="remove_user">Remove User</string>
+    <string name="user_icon">User icon</string>
+    <string name="role_icon">Role icon</string>
+    <string name="calendar_icon">Calendar icon</string>
+    <string name="remove_user_confirmation">Remove User?</string>
+    <string name="remove_user_message_format">Are you sure you want to remove %s from your organisation? This action cannot be undone.</string>
+    <string name="remove">Remove</string>
+    <string name="select_role">Select Role</string>
+    <string name="save_role">Save Role</string>
+    <string name="dash">–</string>
+
+    <!-- User Management alternate names -->
+    <string name="user_mgmt_title">User Management</string>
+    <string name="user_mgmt_subtitle">Manage organisation members</string>
+    <string name="section_add_user">Add New User</string>
+    <string name="hint_user_name">Full name</string>
+    <string name="hint_user_email">Email address</string>
+    <string name="btn_add_user">Add User</string>
+    <string name="hint_search_users">Search users…</string>
+    <string name="label_members_header">Members</string>
+    <string name="user_details_title">User Details</string>
+    <string name="user_details_subtitle">View and manage user information</string>
+    <string name="label_name">Name</string>
+    <string name="label_email">Email</string>
+    <string name="dialog_remove_user_title">Remove User?</string>
+    <string name="dialog_remove_user_msg">Are you sure you want to remove %s from your organisation? This cannot be undone.</string>
+    <string name="btn_remove">Remove</string>
+
+    <string-array name="role_options">
+        <item>Team Member</item>
+        <item>Team Lead</item>
+    </string-array>
+
+    <string-array name="assignable_roles">
+        <item>Team Lead</item>
+        <item>Team Member</item>
+    </string-array>
+
+    <!-- ── Reports ────────────────────────────────────────────────────────── -->
+    <string name="team_reports">Team Reports</string>
+    <string name="view_all_organization_reports">View all organization reports</string>
+    <string name="search_by_name">Search by name…</string>
+    <string name="productive_hours">Productive Hours:</string>
+    <string name="view_details">View Details</string>
+    <string name="daily_report">Daily Report</string>
+    <string name="edit_report">Edit Report</string>
+    <string name="edit_hours">Edit Hours</string>
+    <string name="make_changes_below">Make changes below</string>
+    <string name="what_did_i_do"> What did I do?</string>
+    <string name="what_will_i_do"> What will I do?</string>
+    <string name="are_there_any_blocks"> Are there any blocks?</string>
+    <string name="productive_hours_label"> Productive Hours</string>
+    <string name="work_details"> Work Details</string>
+    <string name="schedule_type">Schedule Type</string>
+    <string name="work_location">Work Location</string>
+    <string name="standup_meeting">StandUp Meeting</string>
+    <string name="attended">Attended</string>
+    <string name="full_time">Full-Time</string>
+    <string name="part_time">Part-Time</string>
+    <string name="contract">Contract</string>
+    <string name="office">Office</string>
+    <string name="remote">Remote</string>
+    <string name="hybrid">Hybrid</string>
+    <string name="hours_format">%s hours</string>
+    <string name="no_blockers">No blockers reported</string>
+    <string name="submitted_at_format">Submitted: %s</string>
+    <string name="updated_at_format">Updated: %s</string>
+    <string name="delete_report_title">Delete Report</string>
+    <string name="delete_report_message">Are you sure you want to delete this report? This cannot be undone.</string>
+
+    <!-- Reports alternate names -->
+    <string name="my_reports">My Reports</string>
+    <string name="trainees_reports">Team Reports</string>
+    <string name="select_reports_title">Select Reports to View</string>
+    <string name="select_reports_subtitle">Choose which reports you want to view</string>
+    <string name="view_my_reports">View your personal daily reports</string>
+    <string name="view_team_reports">View all team member daily reports</string>
+    <string name="my_reports_title">My Reports</string>
+    <string name="my_reports_subtitle">Your submitted daily reports</string>
+    <string name="hint_search_date_content">Search by date or content…</string>
+    <string name="empty_reports">No reports found</string>
+    <string name="empty_reports_hint">Start by submitting your first daily report!</string>
+    <string name="tab_my_reports">My Reports</string>
+    <string name="tab_team_reports">Team Reports</string>
+    <string name="label_you">You</string>
+    <string name="hours_suffix">h</string>
+    <string name="screen_daily_report">Daily Report</string>
+    <string name="screen_edit_report">Edit Report</string>
+    <string name="subtitle_make_changes">Make changes below</string>
+    <string name="section_what_did"> What did I do?</string>
+    <string name="section_what_will"> What will I do?</string>
+    <string name="section_blockers"> Any blocks? (Optional)</string>
+    <string name="section_hours"> Productive Hours</string>
+    <string name="section_work_details"> Work Details</string>
+    <string name="hint_what_did">Describe your completed tasks…</string>
+    <string name="hint_what_will">Describe your planned work…</string>
+    <string name="hint_blockers">Any obstacles, blockers…</string>
+    <string name="hint_hours">e.g. 6.5</string>
+    <string name="helper_hours">How many hours were you truly productive?</string>
+    <string name="label_schedule_type">Schedule Type</string>
+    <string name="label_work_location">Work Location</string>
+    <string name="label_standup">StandUp Meeting</string>
+    <string name="radio_full_time">Full-time</string>
+    <string name="radio_part_time">Part-time</string>
+    <string name="radio_contract">Contract</string>
+    <string name="radio_office">Office</string>
+    <string name="radio_remote">Remote</string>
+    <string name="radio_hybrid">Hybrid</string>
+    <string name="radio_attended">Attended</string>
+    <string name="radio_missed">Missed</string>
+    <string name="radio_late">Late</string>
+    <string name="hint_missed_reason">Reason for missing</string>
+    <string name="label_productive_hours_card">Productive Hours</string>
+    <string name="label_standup_card">Standup</string>
+    <string name="label_schedule_card">Schedule Type</string>
+    <string name="label_work_location_card">Work Location</string>
+    <string name="label_no_blockers">No blockers reported</string>
+    <string name="label_missed_reason">Reason for Missing:</string>
+    <string name="label_submitted_at">Submitted: %s</string>
+    <string name="label_updated_at">Updated: %s</string>
+    <string name="schedule_full_time">Full-time</string>
+    <string name="schedule_part_time">Part-time</string>
+    <string name="schedule_contract">Contract</string>
+    <string name="location_office">Office</string>
+    <string name="location_remote">Remote</string>
+    <string name="location_hybrid">Hybrid</string>
+    <string name="dialog_select_reports_title">Select Reports</string>
+    <string name="dialog_select_reports_subtitle">Which reports would you like to view?</string>
+    <string name="dialog_my_reports_desc">View your personal daily reports</string>
+    <string name="dialog_team_reports_desc">View all team member daily reports</string>
+    <string name="btn_edit_hours">Edit Hours</string>
+    <string name="btn_edit_report">Edit</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_submit_daily">Submit Daily Report</string>
+    <string name="dialog_delete_report_title">Delete Report</string>
+    <string name="dialog_delete_report_msg">Are you sure you want to delete this report? This cannot be undone.</string>
+    <string name="dialog_edit_hours_title">Edit Productive Hours</string>
+    <string name="report_hours_format">%sh</string>
+    <string name="report_description_suffix">...</string>
+
+    <!-- Daily Standup Submission -->
+    <string name="screen_standup_title">Your Daily StandUp </string>
+    <string name="label_expand">Expand</string>
+
+    <!-- ── Role display names ─────────────────────────────────────────────── -->
+    <string name="role_owner">Owner</string>
+    <string name="role_team_lead">Team Lead</string>
+    <string name="role_team_member">Team Member</string>
+
+    <!-- ── Common ─────────────────────────────────────────────────────────── -->
+    <string name="ok">OK</string>
+    <string name="close">Close</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="submit">Submit</string>
+    <string name="arrow">Arrow</string>
+    <string name="icon_description">Icon</string>
+    <string name="loading">Loading…</string>
+    <string name="expand">Expand</string>
+    <string name="collapse">Collapse</string>
+
+    <!-- ── Navigation labels ──────────────────────────────────────────────── -->
+    <string name="home">Home</string>
+    <string name="users">Users</string>
+    <string name="reports">Reports</string>
+    <string name="settings">Settings</string>
+    <string name="team_member">Team Member</string>
+    <string name="title_home">Home</string>
+    <string name="title_reports">Reports</string>
+    <string name="title_analytics">Analytics</string>
+    <string name="title_settings">Settings</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_users">Users</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- ── Errors ─────────────────────────────────────────────────────────── -->
+    <string name="error_loading_data">Failed to load data</string>
+    <string name="error_network">Network error. Please check your connection</string>
+    <string name="error_server">Server error. Please try again later</string>
+    <string name="error_unauthorized">Unauthorized. Please log in again</string>
+    <string name="error_user_not_found">User not found</string>
+    <string name="error_report_not_found">Report not found</string>
+    <string name="error_field_required">This field is required</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+
+    <!-- Error alternate names -->
+    <string name="err_loading">Failed to load data</string>
+    <string name="err_network">Network error. Please check your connection</string>
+    <string name="err_server">Server error. Please try again later</string>
+    <string name="err_user_not_found">User not found</string>
+    <string name="err_report_not_found">Report not found</string>
+    <string name="err_field_required">This field is required</string>
+    <string name="err_hours_invalid">Please enter a valid number</string>
+    <string name="err_hours_negative">Hours cannot be negative</string>
+    <string name="err_hours_exceed">Hours cannot exceed 24</string>
+    <string name="err_hours_required">Hours is required</string>
+    <string name="err_name_empty">Name cannot be empty</string>
+    <string name="err_name_short">Name must be at least 2 characters</string>
+    <string name="err_name_long">Name must be less than 50 characters</string>
+    <string name="err_no_permission">You don\'t have permission to perform this action</string>
+    <string name="err_select_role">Please select a role first</string>
+    <string name="err_no_changes">No changes to save</string>
+    <string name="err_org_required">Organisation name is required</string>
+    <string name="err_org_short">Organisation name must be at least 3 characters</string>
+    <string name="err_org_long">Organisation name is too long (max 50 characters)</string>
+    <string name="err_org_chars">Only letters, numbers, spaces and hyphens allowed</string>
+    <string name="err_name_required">Your name is required</string>
+    <string name="err_email_required">Email is required</string>
+    <string name="err_email_invalid">Please enter a valid email address</string>
+    <string name="err_email_long">Email is too long</string>
+    <string name="err_password_required">Password is required</string>
+    <string name="err_password_short">Password must be at least 6 characters</string>
+    <string name="err_password_long">Password is too long (max 50 characters)</string>
+    <string name="err_password_uppercase">Password must contain at least one uppercase letter</string>
+    <string name="err_password_lowercase">Password must contain at least one lowercase letter</string>
+    <string name="err_password_number">Password must contain at least one number</string>
+    <string name="err_password_spaces">Password cannot contain spaces</string>
+    <string name="err_confirm_password_required">Please confirm your password</string>
+    <string name="err_passwords_mismatch">Passwords do not match</string>
+    <string name="err_terms">Please agree to the Terms of Service and Privacy Policy</string>
+    <string name="err_otp_incomplete">Please enter the complete OTP</string>
+    <string name="err_invalid_credentials">Invalid email or password</string>
+    <string name="err_timeout">Connection timeout. Please try again</string>
+    <string name="err_email_not_found">Email not found. Please check and try again</string>
+    <string name="err_invalid_otp">Invalid or expired OTP. Please request a new one</string>
+    <string name="err_otp_not_found">Error: OTP not found</string>
+
+    <!-- ── Success messages ───────────────────────────────────────────────── -->
+    <string name="success_report_submitted">Report submitted successfully</string>
+    <string name="success_report_updated">Report updated successfully</string>
+    <string name="success_saved">Saved successfully</string>
+    <string name="success_role_updated">Role updated successfully</string>
+    <string name="success_user_removed">User removed successfully</string>
+    <string name="success_hours_updated">Hours updated successfully</string>
+    <string name="success_report_deleted">Report deleted</string>
+    <string name="success_user_created">User created successfully</string>
+    <string name="success_name_updated">Name updated successfully</string>
+    <string name="success_logged_out">Logged out successfully</string>
+    <string name="success_account_deleted">Account deleted successfully</string>
+
+    <!-- Toast messages -->
+    <string name="toast_reg_success">Registration successful! Please sign in.</string>
+    <string name="toast_welcome_format">Welcome back, %s!</string>
+    <string name="toast_otp_sent_format">OTP sent! Code: %s</string>
+    <string name="toast_reset_link_sent">Reset link sent!</string>
+    <string name="toast_otp_verified">OTP Verified!</string>
+    <string name="toast_password_reset_success">Password reset successfully!</string>
+    <string name="toast_submit_success">Report submitted successfully!</string>
+
+    <!-- ── Auth loading states ───────────────────────────────────────────── -->
+    <string name="btn_signing_in">Signing in…</string>
+    <string name="btn_creating">Creating…</string>
+    <string name="btn_sending">Sending…</string>
+    <string name="btn_verifying">Verifying…</string>
+    <string name="btn_resetting">Resetting…</string>
+    <string name="btn_submitting">Submitting…</string>
+    <string name="btn_deleting">Deleting…</string>
+    <string name="btn_logging_out">Logging out…</string>
+
+    <!-- Forgot password additional -->
+    <string name="resend_in_format">Resend code in %ds</string>
+    <string name="btn_resend">Resend</string>
+    <string name="btn_verify_code">Verify Code</string>
+
+    <!-- Dashboard additional -->
+    <string name="label_org_insights">Organisation Insights</string>
+    <string name="label_avg_daily_reports">Avg. Daily Reports</string>
+    <string name="label_trainees">Team Members</string>
+    <string name="label_team_leads_card">Team Leads</string>
+    <string name="screen_recent_activity">Recent Activity</string>
+    <string name="empty_activity_msg">No recent activity</string>
+
+    <!-- ── Settings dialogs ───────────────────────────────────────────────── -->
+    <string name="dialog_logout_title">Log Out</string>
+    <string name="dialog_logout_msg">Are you sure you want to log out?</string>
+    <string name="dialog_delete_account_title">Delete Account</string>
+    <string name="dialog_delete_account_msg">Are you sure you want to delete your account? This action cannot be undone and all your data will be permanently removed.</string>
+    <string name="dialog_delete_account_typed_msg">This will permanently delete your organisation and ALL data including all users and reports. This cannot be undone.\n\nType DELETE to confirm.</string>
+    <string name="hint_type_delete_to_confirm">Type "DELETE" to confirm</string>
+
+    <!-- ── Content Descriptions (accessibility) ─────────────────────────── -->
+    <string name="cd_back">Back</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_expand">Expand section</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_avatar">User avatar</string>
+
+    <!-- ── Misc ──────────────────────────────────────────────────────────── -->
+    <string name="help_coming_soon">Help &amp; Support — Coming soon</string>
+    <string name="success_logged_out_fallback">Logged out</string>
+
+    <!-- Add these to your existing strings.xml file -->
+
+    <!-- Dashboard missing strings -->
+    <string name="label_recent_activity_section">Recent Activity</string>
+
+    <!-- Reports missing strings -->
+    <string name="hint_search_name">Search by name…</string>
+
+    <!-- User Details missing strings -->
+    <string name="label_role">Role</string>
+    <string name="label_joined">Joined</string>
+    <string name="hint_select_role">Select role…</string>
+
+    <!-- Also ensure these related strings exist (they should from previous fixes, but just in case) -->
+    <string name="team_reports_title">Team Reports</string>
+    <string name="team_reports_subtitle">All organisation reports</string>
+    <string name="btn_save_role">Save Role</string>
+    <string name="btn_remove_user">Remove User</string>
+    <string name="enter_hours_between_0_and_24">Enter hours between 0 and 24</string>
+    <string name="friday_march_6_2026">Friday, March 6, 2026</string>
+    <string name="eeee_mmmm_d_yyyy">EEEE, MMMM d, yyyy</string>
+    <string name="yyyy_mm_dd">yyyy-MM-dd</string>
+    <string name="full_time_capital">FULL_TIME</string>
+    <string name="part_time_capital">PART_TIME</string>
+    <string name="contract_capital">CONTRACT</string>
+    <string name="office_capital">OFFICE</string>
+    <string name="remote_capital">REMOTE</string>
+    <string name="hybrid_capital">HYBRID</string>
+    <string name="productive_hours_is_required">Productive hours is required</string>
+    <string name="please_enter_a_valid_number">Please enter a valid number</string>
+    <string name="hours_cannot_be_negative">Hours cannot be negative</string>
+    <string name="hours_cannot_exceed_24">Hours cannot exceed 24</string>
+    <string name="this_field_is_required">This field is required</string>
+    <string name="please_provide_at_least_10_characters">Please provide at least 10 characters</string>
+    <string name="maximum_500_characters_allowed">Maximum 500 characters allowed</string>
+    <string name="techcorp_owner_dashboard">TechCorp • Owner Dashboard</string>
+    <string name="_24">24</string>
+    <string name="_3_this_week">+3 this week</string>
+    <string name="_5">5</string>
+    <string name="_1_this_month">+1 this month</string>
+    <string name="_18">18</string>
+    <string name="_2_this_week">+2 this week</string>
+    <string name="_16_24">16/24</string>
+    <string name="_67_completion">67% completion</string>
+    <string name="_18_5">18.5</string>
+    <string name="_12">+12%</string>
+    <string name="_15_users">15 users</string>
+    <string name="_1f">%.1f</string>
+    <string name="_0">+0%</string>
+    <string name="users_small">%1$d users</string>
+    <string name="team_lead_added">TEAM_LEAD_ADDED</string>
+    <string name="report_submitted">REPORT_SUBMITTED</string>
+    <string name="organization_joined">ORGANIZATION_JOINED</string>
+    <string name="profile_updated">PROFILE_UPDATED</string>
+    <string name="trainee_added">TRAINEE_ADDED</string>
+    <string name="not_found">not found</string>
+    <string name="network">network</string>
+    <string name="timeout">timeout</string>
+    <string name="no_otp_key_found_please_request_a_new_code">No OTP key found. Please request a new code.</string>
+    <string name="email_cannot_be_empty">Email cannot be empty</string>
+    <string name="invalid_email_format">Invalid email format</string>
+    <string name="otp">otp</string>
+    <string name="a_z_capital">.*[A-Z].*</string>
+    <string name="a_z">.*[a-z].*</string>
+    <string name="d">.*\\d.*</string>
+    <string name="invalid">invalid</string>
+    <string name="expired">expired</string>
+    <string name="loginfragment">LoginFragment</string>
+    <string name="save_user_data_error">Save user data error</string>
+    <string name="credentials">credentials</string>
+    <string name="password_cannot_be_empty">Password cannot be empty</string>
+    <string name="hello_mike_chen">Hello, Mike Chen!</string>
+    <string name="today_tuesday_feb_3_techcorp_solutions">Today, Tuesday, Feb 3 • TechCorp Solutions</string>
+    <string name="_7_day_streak">7-Day Streak!</string>
+    <string name="keep_going_3_more_days_until_your_weekly_goal">Keep going! 3 more days until your weekly goal</string>
+    <string name="_4_7_days">4/7 days</string>
+    <string name="hour">⏱️</string>
+    <string name="_22_5h">22.5h</string>
+    <string name="rocket">🚀</string>
+    <string name="activity_level">Activity Level</string>
+    <string name="highly_active">Highly Active</string>
+    <string name="submit_today_s_report">Submit Today\'s Report</string>
+    <string name="recent_updates">Recent Updates</string>
+    <string name="submitted">Submitted</string>
+    <string name="wednesday_january_14_2025">Wednesday, January 14, 2025</string>
+    <string name="submitted_at_7_45_pm">Submitted at 7:45 PM</string>
+    <string name="team_meeting_code_review_bug_fixes_productive_hours_6_0">Team meeting, code review, bug fixes. Productive hours: 6.0...</string>
+    <string name="view_full_report">View Full Report →</string>
+    <string name="report_id">report_id</string>
+    <string name="_1f_s">%.1f%s</string>
+    <string name="eeee_mmm_d">EEEE, MMM d</string>
+    <string name="h_mm_a">h:mm a</string>
+    <string name="report_source">report_source</string>
+    <string name="my_reports_capital">MY_REPORTS</string>
+    <string name="failed_to_load_reports">Failed to load reports</string>
+    <string name="a_za_z0_9_s">^[a-zA-Z0-9\\s-]+$</string>
+    <string name="a_za_z_s">^[a-zA-Z\\s]+$</string>
+    <string name="duplicate">duplicate</string>
+
+
+    <!-- Registration Strings -->
+    <string name="name_cannot_be_empty">Name cannot be empty</string>
+    <string name="organization_name_cannot_be_empty">Organization name cannot be empty</string>
+    <string name="password_min_length">Password must be at least 6 characters</string>
+    <string name="flow_error_occurred">An error occurred. Please try again.</string>
+
+    <!-- Additional Registration UI Strings (Optional) -->
+    <string name="full_name">Full Name</string>
+    <string name="organization_name">Organization Name</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="register_button">Register</string>
+    <string name="login_here">Login here</string>
+    <string name="registration_success">Registration successful! Please login.</string>
+    <string name="registration_failed">Registration failed. Please try again.</string>
+    <string name="standup">Standup</string>
+    <string name="reason_for_missing">Reason for Missing:</string>
+    <string name="any_blocks_optional">Any blocks? (Optional)</string>
+    <string name="describe_your_completed_tasks">Describe your completed tasks...</string>
+    <string name="describe_your_planned_work">Describe your planned work...</string>
+    <string name="any_obstacles_blockers">Any obstacles, blockers...</string>
+    <string name="e_g_6_5">e.g., 6.5</string>
+    <string name="team_member_capital">TEAM_MEMBER</string>
+    <string name="team_reports_capital">TEAM_REPORTS</string>
+    <string name="missed_capital">MISSED</string>
+    <string name="late_capital">LATE</string>
+    <string name="owner_capital">OWNER</string>
+    <string name="team_lead_capital">TEAM_LEAD</string>
+    <string name="mmm_d_yyyy_at_h_mm_a">MMM d, yyyy \'at\' h:mm a</string>
+
+    <!-- Report Details Validation Strings -->
+    <string name="hours_is_required">Hours is required</string>
+    <string name="trainee_capital">TRAINEE</string>
+    <string name="alex_martinez">Alex Martinez</string>
+    <string name="owner_company_com">owner@company.com</string>
+    <string name="techcorp_solutions">TechCorp Solutions</string>
+    <string name="_00">00</string>
+    <string name="pm">PM</string>
+    <string name="_02d">%02d</string>
+    <string name="am">AM</string>
+    <string name="_02d_02d_s">%02d:%02d %s</string>
+    <string name="filter_all">All</string>
+    <string name="filter_today">Today</string>
+    <string name="filter_week">This Week</string>
+    <string name="filter_month">This Month</string>
+
+    <!-- Settings Strings -->
+    <string name="logout_failed">Logout failed</string>
+    <string name="invalid_user_id">Invalid user ID</string>
+    <string name="failed_to_delete_account">Failed to delete account</string>
+    <string name="jan_15_2025">Jan 15, 2025</string>
+    <string name="user_id">user_id</string>
+    <string name="user_name">user_name</string>
+    <string name="user_email">user_email</string>
+    <string name="user_role">user_role</string>
+
+    <string name="no_permission_to_remove_user">You don\'t have permission to remove this user</string>
+    <string name="role_cannot_be_empty">Role cannot be empty</string>
+    <string name="help_amp_support"><![CDATA[Help & Support]]></string>
+    <string name="if_you_are_experiencing_any_issues_please_let_us_know_we_will_try_to_solve_them_as_soon_as_possible">If you are experiencing any issues, please let us know. We will try to solve them as soon as possible.</string>
+    <string name="title">Title</string>
+    <string name="explain_the_problem">Explain the problem</string>
+    <string name="you_can_contact_us_on_this_number">You can contact us on this number</string>
+    <string name="_0712345678">0712345678</string>
+    <string name="add_you_grievance_title_here">Add you grievance title here</string>
+    <string name="type_your_query_here">Type your query here</string>
+    <string name="sarah_smith_was_added_as_team_lead">Sarah Smith was added as Team Lead</string>
+    <string name="_2_hours_ago">2 hours ago</string>
+    <string name="mike_chen">Mike Chen</string>
+    <string name="trainee">Trainee</string>
+    <string name="november_2_2025">November 2, 2025</string>
+    <string name="_8_45_pm">8:45 PM</string>
+    <string name="completed_the_new_dashboard_ui_components_fixed_responsive_layout_issues">Completed the new dashboard UI components, fixed responsive layout issues...</string>
+    <string name="_7_5h">7.5h</string>
+    <string name="a">A</string>
+    <string name="ahmed_al_rashid">Ahmed Al-Rashid</string>
+    <string name="ahmed_company_com">ahmed@company.com</string>
+
+    <!-- Auth Repository Error Messages -->
+    <string name="empty_response_from_server">Empty response from server</string>
+    <string name="network_error_check_connection">Network error. Please check your internet connection</string>
+    <string name="server_error_try_again_later">Server error. Please try again later</string>
+    <string name="unexpected_error_occurred">An unexpected error occurred</string>
+    <string name="failed_to_save_authentication_data">Failed to save authentication data</string>
+    <string name="password_reset_email_sent">Password reset email sent</string>
+    <string name="invalid_server_response">Invalid server response</string>
+    <string name="otp_verified">OTP verified</string>
+    <string name="error_occurred_try_again">An error occurred. Please try again</string>
+    <string name="password_reset_successfully">Password reset successfully</string>
+    <string name="logged_out_successfully">Logged out successfully</string>
+    <string name="account_deleted_successfully">Account deleted successfully</string>
+
+    <!-- 767-->
+   <!-- Dashboard Repository Strings -->
+    <string name="empty_dashboard_response">Empty dashboard response</string>
+    <string name="unexpected_error_occurred_with_message">An unexpected error occurred: %s</string>
+
+    <!-- Dashboard UI Strings (Optional) -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="total_reports">Total Reports</string>
+    <string name="average_productive_hours">Avg Productive Hours</string>
+    <string name="current_streak">Current Streak</string>
+    <string name="completion_rate">Completion Rate</string>
+    <string name="benchmark_title">Your Benchmarks</string>
+    <string name="recent_activity">Recent Activity</string>
+    <string name="no_recent_activity">No recent activity</string>
+    <string name="hours_updated">Hours updated</string>
+    <string name="role_updated">Role updated</string>
+    <string name="user_added">User added</string>
+    <string name="user_removed">User removed</string>
+
+    <!-- Report Repository Strings -->
+    <string name="empty_response">Empty response</string>
+
+
+    <!-- Use Case Strings -->
+    <string name="profile_data_is_null">Profile data is null</string>
+    <string name="users_data_is_null">Users data is null</string>
+    <string name="unknown_error">Unknown error</string>
+    <string name="please_confirm_your_password">Please confirm your password</string>
+    <string name="passwords_do_not_match">Passwords do not match</string>
+    <string name="name_min_length">Name must be at least 2 characters</string>
+    <string name="organization_name_min_length">Organization name must be at least 2 characters</string>
+    <string name="password_must_contain_letters_and_numbers">Password must contain letters and numbers</string>
+    <string name="eeee_mmm_d_yyyy">EEEE, MMM d, yyyy</string>
+    <string name="reportselectiondialog">ReportSelectionDialog</string>
+
+    <!-- Reports Adapters -->
+    <string name="ellipsis">...</string>
+    <string name="date_format_pattern">EEEE, d MMM yyyy</string>
+
+    <!-- Reports Container -->
+    <string name="default_role">TEAM_MEMBER</string>
+    <string name="role_trainee">TRAINEE</string>
+    <string name="report_selection_dialog_tag">ReportSelectionDialog</string>
+
+    <!-- Reports Adapters -->
+    <string name="you">You</string>
+    <string name="users_with_streaks">%d of %d (%d%%)</string>
+
+    <!-- ==================== API Error Handler Strings ==================== -->
+    <string name="error_unknown_occurred">An unknown error occurred</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="error_400">Invalid request. Please check your input</string>
+    <string name="error_401">Invalid credentials. Please check your email and password</string>
+    <string name="error_403">You don\'t have permission to perform this action</string>
+    <string name="error_404">The requested resource was not found</string>
+    <string name="error_409">This action conflicts with existing data</string>
+    <string name="error_422">Invalid data provided</string>
+    <string name="error_429">Too many requests. Please try again later</string>
+    <string name="error_500">Server error. Please try again later</string>
+    <string name="error_503">Service temporarily unavailable. Please try again later</string>
+    <string name="error_504">Request timeout. Please check your connection</string>
+    <!-- ==================== Validation Utils Strings ==================== -->
+    <string name="email_too_long">Email is too long</string>
+    <string name="password_too_long">Password is too long</string>
+    <string name="password_must_contain_number">Password must contain at least one number</string>
+    <string name="password_must_contain_letter">Password must contain at least one letter</string>
+    <string name="name_too_long">Name is too long</string>
+    <string name="name_letters_only">Name can only contain letters</string>
+    <string name="organization_name_too_long">Organization name is too long</string>
+    <string name="otp_cannot_be_empty">OTP cannot be empty</string>
+    <string name="otp_length_required">OTP must be %d digits</string>
+    <string name="otp_digits_only">OTP must contain only numbers</string>
+
+    <!-- ==================== Extension Error Strings ==================== -->
+    <string name="error_no_internet">No internet connection</string>
+    <string name="error_timeout">Connection timeout</string>
+    <string name="mmm_dd_yyyy">MMM dd, yyyy</string>
+    <string name="mmm_dd_yyyy_hh_mm">MMM dd, yyyy HH:mm</string>
+    <string name="share_via">Share via</string>
+    <string name="copied_text">Copied Text</string>
+    <string name="text_plain">text/plain</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <string name="activity_team_lead_added">A new Team Lead was added</string>
+    <string name="activity_report_submitted">A daily report was submitted</string>
+    <string name="activity_org_joined">A user joined the organisation</string>
+    <string name="activity_profile_updated">A profile was updated</string>
+    <string name="activity_trainee_added">A new Team Member was added</string>
+    <string name="activity_user_added">A new user was added</string>
+    <string name="activity_user_deleted">A user was removed</string>
+    <string name="activity_role_changed">A user role was changed</string>
+    <string name="activity_report_updated">A daily report was updated</string>
+
+    <string name="error_name_too_long">Name cannot exceed 70 characters</string>
+    <string name="error_email_too_long">Email cannot exceed 70 characters</string>
+    <string name="error_name_invalid_chars">Name can only contain letters, spaces, and . , @ # &amp;</string>
+    <string name="error_name_too_short">Name must be at least 2 characters</string>
+    <string name="no_users_found">No users found</string>
+
+    <string name="error_min_20_chars">Minimum 20 characters required</string>
+    <string name="helper_min_20_chars">Minimum 20 characters</string>
+    <string name="error_missed_reason_required">Please provide a reason for missing the standup</string>
+    <string name="error_missed_reason_too_short">Reason must be at least 10 characters</string>
+
+    <string name="help_support_title">Help &amp; Support</string>
+    <string name="help_support_subtitle">Include the page name, what happened.</string>
+    <string name="hint_issue_title">Issue title</string>
+    <string name="hint_issue_message">Describe your issue in detail…</string>
+    <string name="btn_send">Send Message</string>
+    <string name="success_message_sent">Your message has been sent successfully</string>
+    <string name="error_message_too_short">Message must be at least 20 characters</string>
+
+    <string name="dialog_delete_owner_account_msg">Your account will be deleted. The organisation and all other users will remain. You must have at least one other Owner before deleting your account.\n\nType DELETE to confirm.</string>
+    <string name="hint_type_delete">Type DELETE to confirm</string>
+    <string name="error_no_other_owner">Cannot delete account. Please assign another Owner first.</string>
+    <string name="error_max_owners_reached">Organisation already has 2 Owners. Remove an Owner first.</string>
+    <string name="error_cannot_delete_self_owner_flow">You cannot remove your own Owner account from this screen.</string>
+
+    <!-- ── Absent Report ─────────────────────────────────────────────────── -->
+    <string name="mark_as_absent">Mark as Absent</string>
+    <string name="absent_description">Skip work fields and log your absence</string>
+    <string name="absent_reason_label">Reason for Absence</string>
+    <string name="absent_reason_hint">Why are you absent today?</string>
+    <string name="no_absent_reason">No reason provided</string>
+    <string name="absent_reason_prefix">Absent – </string>
+    <string name="badge_absent">🚫 Absent</string>
+
+    <!-- ── Private Report ────────────────────────────────────────────────── -->
+    <string name="private_report_label">Private Report</string>
+    <string name="private_report_description">Only Owner &amp; Team Lead can view this report</string>
+    <string name="badge_private">🔒 Private</string>
+
+    <!-- ── Schedule Type ─────────────────────────────────────────────────── -->
+    <string name="flexible">Flexible</string>
+
+    <!-- ── Team Lead Assignment ───────────────────────────────────────────── -->
+    <string name="assign_team_lead_label">Assign to Team Lead (optional)</string>
+    <string name="no_team_lead_selected">No team lead selected</string>
+
+    <!-- ── Added By ───────────────────────────────────────────────────────── -->
+    <string name="added_by_format">Added by %s</string>
+
+    <!-- ── Owner restriction ─────────────────────────────────────────────── -->
+    <string name="owner_cannot_submit_report">Owners manage reports — they don\'t submit them.</string>
+
+    <!-- ── Feedback / Comments ───────────────────────────────────────────── -->
+    <string name="feedback_section_title">Feedback</string>
+    <string name="no_feedback_yet">No feedback yet.</string>
+    <string name="feedback_hint">Write feedback…</string>
+    <string name="add_feedback">Add Feedback</string>
+    <string name="success_feedback_added">Feedback added.</string>
+    <string name="error_feedback_empty">Feedback cannot be empty.</string>
+
+    <!-- ── User Info Editing ──────────────────────────────────────────────── -->
+    <string name="btn_edit_user_info">Edit Info</string>
+    <string name="hint_edit_name">Name</string>
+    <string name="hint_edit_email">Email</string>
+    <string name="btn_save_user_info">Save</string>
+    <string name="success_user_info_updated">User info updated.</string>
+    <string name="hint_company_name">Company Name</string>
+    <string name="label_company_name">Company Name</string>
+    <string name="success_company_name_updated">Company name updated.</string>
+
+</resources>

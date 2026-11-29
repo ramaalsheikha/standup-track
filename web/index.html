@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | StandUp Track</title>
+
+  <link rel="stylesheet" href="css/index.css" />
+</head>
+
+<body>
+  <main class="auth-layout">
+    <section class="auth-visual">
+      <div class="brand">
+        <div class="logo-mark">SUT</div>
+
+        <div>
+          <h1>StandUp Track</h1>
+          <p>Clean reports. Clear teams.</p>
+        </div>
+      </div>
+
+      <div class="visual-copy">
+        <span class="eyebrow">Professional standup management</span>
+        <h2>Run your daily team updates with clarity.</h2>
+        <p>
+          Track reports, review blockers, follow Team Member progress, and keep
+          every team member aligned from one polished dashboard.
+        </p>
+      </div>
+
+      <div class="mini-stats">
+        <div class="mini-card">
+          <strong>Daily</strong>
+          <span>team reporting</span>
+        </div>
+
+        <div class="mini-card">
+          <strong>Role</strong>
+          <span>based control</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="auth-panel">
+      <article class="auth-card">
+        <h2>Welcome back</h2>
+        <p>Sign in to continue to your organization dashboard.</p>
+
+        <form id="loginForm" class="form">
+          <div class="field">
+            <label>Email</label>
+            <input id="email" type="email" required placeholder="name@example.com" />
+          </div>
+
+          <div class="field">
+            <label>Password</label>
+            <input id="password" type="password" required placeholder="••••••••" />
+          </div>
+
+          <button class="btn btn-primary" type="submit">Sign in</button>
+        </form>
+
+        <div class="link-row">
+          <a href="register.html">Create organization</a>
+          <a href="forgot.html">Forgot password?</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/index.js"></script>
+</body>
+
+</html>

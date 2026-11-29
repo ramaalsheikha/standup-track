@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph_owner"
+    app:startDestination="@id/nav_settings">
+
+    <fragment
+        android:id="@+id/nav_dashboard"
+        android:name="com.example.standuptrackapp.presentation.home.DashboardFragment"
+        android:label="Dashboard" />
+
+    <fragment
+        android:id="@+id/nav_user_management"
+        android:name="com.example.standuptrackapp.presentation.users.UserManagementFragment"
+        android:label="Users" />
+
+    <fragment
+        android:id="@+id/nav_team_reports"
+        android:name="com.example.standuptrackapp.presentation.reports.TeamReportsFragment"
+        android:label="Reports" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.standuptrackapp.presentation.settings.SettingsFragment"
+        android:label="Settings" />
+
+    <fragment
+        android:id="@+id/nav_reports_details"
+        android:name="com.example.standuptrackapp.presentation.reports.ReportsDetailsFragment"
+        android:label="ReportsDetailsFragment" />
+    <fragment
+        android:id="@+id/nav_my_reports"
+        android:name="com.example.standuptrackapp.presentation.reports.MyReportsFragment"
+        android:label="My Reports" />
+</navigation>

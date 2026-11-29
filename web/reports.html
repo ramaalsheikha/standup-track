@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Reports | StandUp Track</title>
+
+  <link rel="stylesheet" href="css/reports.css" />
+  <link rel="stylesheet" href="css/Footer.css" />
+</head>
+
+<body data-page="reports">
+  <header class="top-header">
+    <a class="brand" href="dashboard.html">
+      <div class="logo-mark">SUT</div>
+
+      <div>
+        <div class="brand-title">
+          StandUp Track
+        </div>
+
+        <div class="brand-sub">
+          Team progress hub
+        </div>
+      </div>
+    </a>
+
+    <button id="mobileMenu" class="mobile-menu">
+      Menu
+    </button>
+
+    <nav id="mainNav" class="main-nav">
+      <a data-page="dashboard" href="dashboard.html">
+        Dashboard
+      </a>
+
+      <a data-page="reports" href="reports.html">
+        Reports
+      </a>
+
+      <a data-page="submit" data-role-show="TEAM_LEAD,TEAM_MEMBER,TRAINEE" href="submit-report.html">
+        Write Report
+      </a>
+
+      <a data-page="users" data-role-show="OWNER,TEAM_LEAD" href="users.html">
+        Users
+      </a>
+
+      <a data-page="support" href="support.html">
+        Support
+      </a>
+    </nav>
+
+
+    <div class="profile-menu">
+      <button id="profileBtn" class="avatar-btn">
+        <span id="headerAvatar" class="avatar">
+          ST
+        </span>
+
+        <span class="avatar-meta">
+          <span id="headerName" class="avatar-name">
+            Account
+          </span>
+
+          <span id="headerRole" class="avatar-role">
+            Role
+          </span>
+        </span>
+      </button>
+
+      <div id="profileDropdown" class="dropdown">
+        <a href="profile.html">
+          My profile
+        </a>
+
+        <a href="dashboard.html">
+          Dashboard
+        </a>
+
+        <button id="logoutBtn">
+          Logout
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <div class="container">
+      <section class="hero-card">
+        <div>
+          <span class="eyebrow">
+            Reports center
+          </span>
+
+          <h1 class="hero-title">
+            Team reports & owner messages
+          </h1>
+
+          <p id="reportsSubtitle" class="hero-text">
+            Review daily standups, blockers, productive hours,
+            and replies according to your role.
+          </p>
+        </div>
+
+      </section>
+
+      <section class="panel reports-panel">
+        <!-- Tab bar — shown for TEAM_LEAD and TEAM_MEMBER via JS -->
+        <div id="reportsTabs" class="reports-tabs hidden">
+          <button id="tabMyReports"   class="tab-btn tab-active" onclick="switchTab('my')">My Reports</button>
+          <button id="tabTeamReports" class="tab-btn"            onclick="switchTab('team')">Team Reports</button>
+        </div>
+
+        <div class="panel-head reports-head">
+          <h2 class="panel-title" id="reportsListTitle">Reports</h2>
+
+          <div class="report-tools">
+            <select id="dateFilter" class="filter-select">
+              <option value="all">All dates</option>
+              <option value="today">Today</option>
+              <option value="week">This week</option>
+              <option value="month">This month</option>
+            </select>
+
+            <select id="userFilter" class="filter-select">
+              <option value="">All visible users</option>
+            </select>
+
+            <button id="refreshReports" class="btn btn-soft">
+              Refresh
+            </button>
+          </div>
+        </div>
+
+        <div id="reportsList" class="list"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-mark footer-logo">SUT</div>
+        <div>
+          <h3>StandUp Track</h3>
+          <p>Professional team reporting and progress tracking.</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="reports.html">Reports</a>
+        <a href="profile.html">Profile</a>
+        <a href="support.html">Support</a>
+      </div>
+
+      <div class="footer-meta">
+        <span>© 2026 StandUp Track</span>
+        <span>Built for organized teams</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/reports.js"></script>
+</body>
+
+</html>

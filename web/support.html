@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Support | StandUp Track</title>
+
+  <link rel="stylesheet" href="css/support.css" />
+  <link rel="stylesheet" href="css/Footer.css" />
+</head>
+
+<body data-page="support">
+  <header class="top-header">
+    <a class="brand" href="dashboard.html">
+      <div class="logo-mark">SUT</div>
+
+      <div>
+        <div class="brand-title">
+          StandUp Track
+        </div>
+
+        <div class="brand-sub">
+          Team progress hub
+        </div>
+      </div>
+    </a>
+
+    <button id="mobileMenu" class="mobile-menu">
+      Menu
+    </button>
+
+    <nav id="mainNav" class="main-nav">
+      <a data-page="dashboard" href="dashboard.html">
+        Dashboard
+      </a>
+
+      <a data-page="reports" href="reports.html">
+        Reports
+      </a>
+
+      <a data-page="submit" data-role-show="TEAM_LEAD,TEAM_MEMBER,TRAINEE" href="submit-report.html">
+        Write Report
+      </a>
+
+      <a data-page="users" data-role-show="OWNER,TEAM_LEAD" href="users.html">
+        Users
+      </a>
+
+      <a data-page="support" href="support.html">
+        Support
+      </a>
+    </nav>
+
+
+    <div class="profile-menu">
+      <button id="profileBtn" class="avatar-btn">
+        <span id="headerAvatar" class="avatar">
+          ST
+        </span>
+
+        <span class="avatar-meta">
+          <span id="headerName" class="avatar-name">
+            Account
+          </span>
+
+          <span id="headerRole" class="avatar-role">
+            Role
+          </span>
+        </span>
+      </button>
+
+      <div id="profileDropdown" class="dropdown">
+        <a href="profile.html">
+          My profile
+        </a>
+
+        <a href="dashboard.html">
+          Dashboard
+        </a>
+
+        <button id="logoutBtn">
+          Logout
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <div class="container">
+      <section class="hero-card">
+        <div>
+          <span class="eyebrow">
+            Support
+          </span>
+
+          <h1 class="hero-title">
+            Need help?
+          </h1>
+
+          <p class="hero-text">
+            Send a support message from your organization
+            account. This stays connected to the same
+            backend endpoint.
+          </p>
+        </div>
+
+        <aside class="quick-panel">
+          <h3>
+            Tip
+          </h3>
+
+          <p>
+            Include the page name, what happened.
+          </p>
+        </aside>
+      </section>
+
+      <section class="panel" style="margin-top: 18px">
+        <form id="supportForm" class="form-grid">
+          <div class="field full">
+            <label>
+              Title
+            </label>
+
+            <input id="supportTitle" required />
+          </div>
+
+          <div class="field full">
+            <label>
+              Message
+            </label>
+
+            <textarea id="supportMessage" required></textarea>
+          </div>
+
+          <button class="btn btn-primary field full" type="submit">
+            Send message
+          </button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-mark footer-logo">SUT</div>
+        <div>
+          <h3>StandUp Track</h3>
+          <p>Professional team reporting and progress tracking.</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="reports.html">Reports</a>
+        <a href="profile.html">Profile</a>
+        <a href="support.html">Support</a>
+      </div>
+
+      <div class="footer-meta">
+        <span>© 2026 StandUp Track</span>
+        <span>Built for organized teams</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/support.js"></script>
+</body>
+
+</html>

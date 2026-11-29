@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:paddingStart="@dimen/spacing_16"
+    android:paddingEnd="@dimen/spacing_16"
+    android:paddingTop="@dimen/spacing_12"
+    android:paddingBottom="@dimen/spacing_12">
+
+    <!-- Avatar -->
+    <TextView
+        android:id="@+id/tvAvatar"
+        android:layout_width="@dimen/height_avatar"
+        android:layout_height="@dimen/height_avatar"
+        android:background="@drawable/bg_avatar_circle"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:textSize="@dimen/text_lg"
+        android:textStyle="bold"
+        tools:text="@string/a"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/dividerUser" />
+
+    <!-- Name -->
+    <TextView
+        android:id="@+id/tvUserName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_12"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/text_base"
+        android:textStyle="bold"
+        android:ellipsize="end"
+        android:maxLines="1"
+        tools:text="@string/ahmed_al_rashid"
+        app:layout_constraintStart_toEndOf="@id/tvAvatar"
+        app:layout_constraintEnd_toStartOf="@id/tvUserRoleBadge"
+        app:layout_constraintTop_toTopOf="@id/tvAvatar"
+        app:layout_constraintBottom_toTopOf="@id/tvUserEmail" />
+
+    <!-- Email -->
+    <TextView
+        android:id="@+id/tvUserEmail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_12"
+        android:layout_marginTop="@dimen/spacing_2"
+        android:textColor="@color/text_secondary"
+        android:textSize="@dimen/text_sm"
+        android:ellipsize="end"
+        android:maxLines="1"
+        tools:text="@string/ahmed_company_com"
+        app:layout_constraintStart_toEndOf="@id/tvAvatar"
+        app:layout_constraintEnd_toStartOf="@id/tvUserRoleBadge"
+        app:layout_constraintTop_toBottomOf="@id/tvUserName"
+        app:layout_constraintBottom_toTopOf="@id/tvAddedBy" />
+
+    <!-- Added By -->
+    <TextView
+        android:id="@+id/tvAddedBy"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_12"
+        android:layout_marginTop="@dimen/spacing_2"
+        android:textColor="@color/text_hint"
+        android:textSize="@dimen/text_xs"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:visibility="gone"
+        tools:text="Added by Ahmed"
+        app:layout_constraintStart_toEndOf="@id/tvAvatar"
+        app:layout_constraintEnd_toStartOf="@id/tvUserRoleBadge"
+        app:layout_constraintTop_toBottomOf="@id/tvUserEmail"
+        app:layout_constraintBottom_toBottomOf="@id/tvAvatar" />
+
+    <!-- Role badge -->
+    <TextView
+        android:id="@+id/tvUserRoleBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_role_badge"
+        android:paddingStart="@dimen/spacing_8"
+        android:paddingEnd="@dimen/spacing_8"
+        android:paddingTop="@dimen/spacing_4"
+        android:paddingBottom="@dimen/spacing_4"
+        android:textColor="@color/badge_text"
+        android:textSize="@dimen/text_xs"
+        android:textStyle="bold"
+        tools:text="@string/team_member"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <!-- Divider -->
+    <View
+        android:id="@+id/dividerUser"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/height_divider"
+        android:background="@color/divider"
+        android:layout_marginTop="@dimen/spacing_12"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvAddedBy"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

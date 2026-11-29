@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hero card — matches web quick-panel: linear-gradient(135deg, #17324d, #0f2234) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:startColor="#17324D"
+        android:endColor="#0F2234"
+        android:angle="135" />
+    <corners android:radius="16dp" />
+</shape>

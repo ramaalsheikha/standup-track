@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Create Organization | StandUp Track</title>
+
+    <link rel="stylesheet" href="css/register.css" />
+    <link rel="stylesheet" href="css/Footer.css" />
+</head>
+
+<body>
+    <main class="auth-layout">
+        <section class="auth-visual">
+            <div class="brand">
+                <div class="logo-mark">SUT</div>
+
+                <div>
+                    <h1>StandUp Track</h1>
+                    <p>Start a new workspace</p>
+                </div>
+            </div>
+
+            <div class="visual-copy">
+                <span class="eyebrow">
+                    Owner workspace
+                </span>
+
+                <h2>
+                    Create your company hub.
+                </h2>
+
+                <p>
+                    Your first account becomes the organization owner, then you can add
+                    team leads and Team Members from the Users page.
+                </p>
+            </div>
+
+            <div class="mini-stats">
+                <div class="mini-card">
+                    <strong>Owner</strong>
+                    <span>full access</span>
+                </div>
+
+                <div class="mini-card">
+                    <strong>Teams</strong>
+                    <span>organized roles</span>
+                </div>
+
+                <div class="mini-card">
+                    <strong>Reports</strong>
+                    <span>tracked daily</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="auth-panel">
+            <article class="auth-card">
+                <h2>Create organization</h2>
+
+                <p>
+                    Register your company and open the dashboard.
+                </p>
+
+                <form id="registerForm" class="form">
+                    <div class="field">
+                        <label>Your name</label>
+
+                        <input id="name" required placeholder="Hammam" />
+                    </div>
+
+                    <div class="field">
+                        <label>Email</label>
+
+                        <input id="email" type="email" required placeholder="name@example.com" />
+                    </div>
+
+                    <div class="field">
+                        <label>Organization name</label>
+
+                        <input id="organization" required placeholder="Company name" />
+                    </div>
+
+                    <div class="field">
+                        <label>Password</label>
+                        <div class="password-wrap">
+                          <input id="password" type="password" required placeholder="Create password" />
+                          <button type="button" class="pw-toggle" onclick="togglePw('password',this)">Show</button>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary" type="submit">
+                        Create account
+                    </button>
+                </form>
+
+                <div class="link-row">
+                    <a href="index.html">
+                        Already have an account?
+                    </a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="logo-mark footer-logo">SUT</div>
+                <div>
+                    <h3>StandUp Track</h3>
+                    <p>Professional team reporting and progress tracking.</p>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="reports.html">Reports</a>
+                <a href="profile.html">Profile</a>
+                <a href="support.html">Support</a>
+            </div>
+
+            <div class="footer-meta">
+                <span>© 2026 StandUp Track</span>
+                <span>Built for organized teams</span>
+            </div>
+        </div>
+    </footer>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="js/api.js"></script>
+    <script src="js/register.js"></script>
+    <script>
+      function togglePw(id, btn) {
+        var el = document.getElementById(id);
+        if (!el) return;
+        el.type = el.type === 'password' ? 'text' : 'password';
+        btn.textContent = el.type === 'password' ? 'Show' : 'Hide';
+      }
+    </script>
+</body>
+
+</html>

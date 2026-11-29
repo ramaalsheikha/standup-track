@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Users | StandUp Track</title>
+
+  <link rel="stylesheet" href="css/users.css" />
+  <link rel="stylesheet" href="css/Footer.css" />
+</head>
+
+<body data-page="users">
+  <header class="top-header">
+    <a class="brand" href="dashboard.html">
+      <div class="logo-mark">SUT</div>
+
+      <div>
+        <div class="brand-title">
+          StandUp Track
+        </div>
+
+        <div class="brand-sub">
+          Team progress hub
+        </div>
+      </div>
+    </a>
+
+    <button id="mobileMenu" class="mobile-menu">
+      Menu
+    </button>
+
+    <nav id="mainNav" class="main-nav">
+      <a data-page="dashboard" href="dashboard.html">
+        Dashboard
+      </a>
+
+      <a data-page="reports" href="reports.html">
+        Reports
+      </a>
+
+      <a data-page="submit" data-role-show="TEAM_LEAD,TEAM_MEMBER,TRAINEE" href="submit-report.html">
+        Write Report
+      </a>
+
+      <a data-page="users" data-role-show="OWNER,TEAM_LEAD" href="users.html">
+        Users
+      </a>
+
+      <a data-page="support" href="support.html">
+        Support
+      </a>
+    </nav>
+
+
+    <div class="profile-menu">
+      <button id="profileBtn" class="avatar-btn">
+        <span id="headerAvatar" class="avatar">
+          ST
+        </span>
+
+        <span class="avatar-meta">
+          <span id="headerName" class="avatar-name">
+            Account
+          </span>
+
+          <span id="headerRole" class="avatar-role">
+            Role
+          </span>
+        </span>
+      </button>
+
+      <div id="profileDropdown" class="dropdown">
+        <a href="profile.html">
+          My profile
+        </a>
+
+        <a href="dashboard.html">
+          Dashboard
+        </a>
+
+        <button id="logoutBtn">
+          Logout
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <div class="container">
+      <section class="hero-card">
+        <div>
+          <span class="eyebrow">
+            User management
+          </span>
+
+          <h1 class="hero-title">
+            Manage your organization people
+          </h1>
+
+          <p id="usersSubtitle" class="hero-text">
+            Owners can manage every role.
+            Team leads can add and manage
+            Team Members only.
+          </p>
+        </div>
+
+        <aside class="quick-panel">
+          <h3>
+            Added by tracking
+          </h3>
+
+          <p>
+            Users cards show who added each
+            Team Members when the backend returns
+            that data. The UI is ready for
+            added-by fields.
+          </p>
+        </aside>
+      </section>
+
+      <section class="panel" style="margin-top: 18px">
+        <div class="panel-head">
+          <h2 class="panel-title">
+            Add user
+          </h2>
+
+          <span id="permissionBadge" class="badge">
+            Permissions
+          </span>
+        </div>
+
+        <form id="createUserForm" class="form-grid">
+          <div class="field">
+            <label>Name</label>
+
+            <input id="newUserName" required />
+          </div>
+
+          <div class="field">
+            <label>Email</label>
+
+            <input id="newUserEmail" type="email" required />
+          </div>
+
+          <div class="field">
+            <label>Password</label>
+            <div class="password-wrap">
+              <input id="newUserPassword" type="password" required />
+              <button type="button" class="pw-toggle" onclick="togglePw('newUserPassword',this)">Show</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Role</label>
+
+            <select id="newUserRole">
+              <option value="TRAINEE">Team Member</option>
+              <option value="TEAM_LEAD">Team Lead</option>
+              <option value="OWNER" data-owner-only>Owner</option>
+            </select>
+          </div>
+
+          <button class="btn btn-primary field full" type="submit">
+            Add user
+          </button>
+        </form>
+      </section>
+
+      <section class="panel" style="margin-top: 18px">
+        <div class="panel-head">
+          <h2 class="panel-title">
+            Users
+          </h2>
+
+          <button id="refreshUsers" class="btn btn-soft">
+            Refresh
+          </button>
+        </div>
+
+        <div id="usersList" class="list"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-mark footer-logo">SUT</div>
+        <div>
+          <h3>StandUp Track</h3>
+          <p>Professional team reporting and progress tracking.</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="reports.html">Reports</a>
+        <a href="profile.html">Profile</a>
+        <a href="support.html">Support</a>
+      </div>
+
+      <div class="footer-meta">
+        <span>© 2026 StandUp Track</span>
+        <span>Built for organized teams</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- Edit User Modal (OWNER and TEAM_LEAD) -->
+  <div id="editUserModal" class="modal-overlay">
+    <div class="modal-box">
+      <h3 class="modal-title">Edit User</h3>
+      <form id="editUserForm" class="form-grid">
+        <input type="hidden" id="editUserId" />
+        <div class="field">
+          <label>Name</label>
+          <input id="editUserName" required />
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input id="editUserEmail" type="email" required />
+        </div>
+        <div class="field full" id="editRoleField">
+          <label>Role</label>
+          <select id="editUserRole">
+            <option value="TRAINEE">Team Member</option>
+            <option value="TEAM_LEAD">Team Lead</option>
+            <option value="OWNER" data-owner-only>Owner</option>
+          </select>
+        </div>
+        <div class="field full" id="editTeamLeadField" style="display:none">
+          <label>Team Lead</label>
+          <select id="editUserTeamLeadSelect">
+            <option value="">No team lead</option>
+          </select>
+        </div>
+        <div class="modal-actions field full">
+          <button type="button" id="cancelEditUser" class="btn btn-soft">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Reset Password Modal (OWNER and TEAM_LEAD) -->
+  <div id="resetPasswordModal" class="modal-overlay">
+    <div class="modal-box">
+      <h3 class="modal-title">Reset Password</h3>
+      <form id="resetPasswordForm" class="form-grid">
+        <input type="hidden" id="resetPasswordUserId" />
+        <div class="field full">
+          <label>New Password</label>
+          <div class="password-wrap">
+            <input id="resetPasswordInput" type="password" required minlength="6" placeholder="Minimum 6 characters" />
+            <button type="button" class="pw-toggle" onclick="togglePw('resetPasswordInput',this)">Show</button>
+          </div>
+        </div>
+        <div class="modal-actions field full">
+          <button type="button" id="cancelResetPassword" class="btn btn-soft">Cancel</button>
+          <button type="submit" class="btn btn-primary">Reset Password</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/users.js"></script>
+</body>
+
+</html>

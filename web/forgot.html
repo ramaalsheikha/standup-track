@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Reset Password | StandUp Track</title>
+
+  <link rel="stylesheet" href="css/forgot.css" />
+  <link rel="stylesheet" href="css/Footer.css" />
+</head>
+
+<body>
+  <main class="auth-layout">
+    <section class="auth-visual">
+      <div class="brand">
+        <div class="logo-mark">SUT</div>
+
+        <div>
+          <h1>StandUp Track</h1>
+          <p>Recover access</p>
+        </div>
+      </div>
+
+      <div class="visual-copy">
+        <span class="eyebrow">
+          Secure reset
+        </span>
+
+        <h2>
+          Get back into your team hub.
+        </h2>
+
+        <p>
+          Request an OTP from the backend, then set a new password
+          using the returned reset details.
+        </p>
+      </div>
+    </section>
+
+    <section class="auth-panel">
+      <article class="auth-card">
+        <h2>Reset password</h2>
+
+        <p>
+          Enter your email to request an OTP.
+        </p>
+
+        <form id="forgotForm" class="form">
+          <div class="field">
+            <label>Email</label>
+
+            <input id="email" type="email" required />
+          </div>
+
+          <button class="btn btn-primary" type="submit">
+            Send OTP
+          </button>
+        </form>
+
+        <form id="resetForm" class="form hidden" style="margin-top: 18px">
+          <div class="field">
+            <label>OTP Key</label>
+
+            <input id="otpKey" required />
+          </div>
+
+          <div class="field">
+            <label>OTP</label>
+
+            <input id="otp" required />
+          </div>
+
+          <div class="field">
+            <label>New password</label>
+
+            <input id="newPassword" type="password" required />
+          </div>
+
+          <button class="btn btn-primary" type="submit">
+            Update password
+          </button>
+        </form>
+
+        <div class="link-row">
+          <a href="index.html">
+            Back to login
+          </a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-mark footer-logo">SUT</div>
+        <div>
+          <h3>StandUp Track</h3>
+          <p>Professional team reporting and progress tracking.</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="reports.html">Reports</a>
+        <a href="profile.html">Profile</a>
+        <a href="support.html">Support</a>
+      </div>
+
+      <div class="footer-meta">
+        <span>© 2026 StandUp Track</span>
+        <span>Built for organized teams</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/forgot.js"></script>
+</body>
+
+</html>

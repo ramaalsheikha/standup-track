@@ -1,0 +1,9 @@
+## Copy this file to local.properties (or define BASE_URL env var)
+## and customize for your machine/environment.
+##
+## The Android Gradle build reads BASE_URL from:
+## 1) Gradle property BASE_URL (including local.properties)
+## 2) Environment variable BASE_URL
+## 3) Fallback default in app/build.gradle.kts
+
+BASE_URL=http://localhost:8080/api/

@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <!-- ── Toolbar ── -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:elevation="2dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/_12sdp">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="@dimen/_32sdp"
+                android:layout_height="@dimen/_32sdp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/back"
+                android:src="@drawable/ic_arrow_back"
+                app:tint="@color/black"
+                android:autoMirrored="true"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_12sdp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/user_details"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_18ssp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="@string/view_and_manage_user_information"
+                    android:textColor="@color/secondary_text"
+                    android:textSize="@dimen/_12ssp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <!-- ── Scrollable content ── -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/_16sdp">
+
+            <!-- ── User Info card ── -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardUserInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="@dimen/_12sdp"
+                app:cardElevation="2dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/_20sdp">
+
+                    <!-- Edit info button (OWNER only, hidden by default) -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnEditUserInfo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_36sdp"
+                        android:layout_gravity="end"
+                        android:layout_marginBottom="@dimen/_8sdp"
+                        android:text="@string/btn_edit_user_info"
+                        android:textAllCaps="false"
+                        android:textSize="@dimen/_13ssp"
+                        android:visibility="gone"
+                        app:cornerRadius="@dimen/_8sdp"
+                        style="@style/App.Button.Primary" />
+
+                    <!-- Name -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/name"
+                            android:textColor="@color/secondary_text"
+                            android:textSize="@dimen/_12ssp" />
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_4sdp">
+
+                            <TextView
+                                android:id="@+id/tvUserName"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/_16ssp"
+                                android:textStyle="bold"
+                                tools:text="@string/alex_martinez" />
+
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:id="@+id/tilEditName"
+                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:hint="@string/hint_edit_name"
+                                android:visibility="gone"
+                                app:boxStrokeColor="@color/border"
+                                app:boxCornerRadiusTopStart="@dimen/_8sdp"
+                                app:boxCornerRadiusTopEnd="@dimen/_8sdp"
+                                app:boxCornerRadiusBottomStart="@dimen/_8sdp"
+                                app:boxCornerRadiusBottomEnd="@dimen/_8sdp">
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/etEditName"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:inputType="textPersonName"
+                                    android:textSize="@dimen/_14ssp" />
+                            </com.google.android.material.textfield.TextInputLayout>
+
+                        </FrameLayout>
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="@dimen/_16sdp"
+                        android:layout_marginBottom="@dimen/_16sdp"
+                        android:background="@color/divider" />
+
+                    <!-- Email -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/email"
+                            android:textColor="@color/secondary_text"
+                            android:textSize="@dimen/_12ssp" />
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_4sdp">
+
+                            <TextView
+                                android:id="@+id/tvUserEmail"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:maxLines="1"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/_15ssp"
+                                android:textStyle="bold"
+                                tools:text="alex@company.com" />
+
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:id="@+id/tilEditEmail"
+                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:hint="@string/hint_edit_email"
+                                android:visibility="gone"
+                                app:boxStrokeColor="@color/border"
+                                app:boxCornerRadiusTopStart="@dimen/_8sdp"
+                                app:boxCornerRadiusTopEnd="@dimen/_8sdp"
+                                app:boxCornerRadiusBottomStart="@dimen/_8sdp"
+                                app:boxCornerRadiusBottomEnd="@dimen/_8sdp">
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/etEditEmail"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:inputType="textEmailAddress"
+                                    android:textSize="@dimen/_14ssp" />
+                            </com.google.android.material.textfield.TextInputLayout>
+
+                        </FrameLayout>
+
+                    </LinearLayout>
+
+                    <!-- Save info button (visible only in edit mode) -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnSaveUserInfo"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_44sdp"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:text="@string/btn_save_user_info"
+                        android:textAllCaps="false"
+                        android:textSize="@dimen/_14ssp"
+                        android:visibility="gone"
+                        app:cornerRadius="@dimen/_8sdp"
+                        style="@style/App.Button.Primary" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="@dimen/_16sdp"
+                        android:layout_marginBottom="@dimen/_16sdp"
+                        android:background="@color/divider" />
+
+                    <!-- ── Role section ──
+                         tvRoleDisplay  → visible for TEAM_LEAD and TEAM_MEMBER callers (read-only)
+                         tilRole        → visible for OWNER callers (editable spinner)
+                         btnSaveRole    → appears only when OWNER picks a different role
+                    -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/role"
+                            android:textColor="@color/secondary_text"
+                            android:textSize="@dimen/_12ssp" />
+
+                        <!--
+                            Plain-text role display.
+                            Shown immediately from bundle; hidden for OWNER who gets spinner instead.
+                            Visibility toggled in UserDetailsFragment.setupRoleSection().
+                        -->
+                        <TextView
+                            android:id="@+id/tvRoleDisplay"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_15ssp"
+                            android:textStyle="bold"
+                            android:visibility="visible"
+                            tools:text="@string/team_member" />
+
+                        <!--
+                            Editable spinner — shown only for OWNER callers.
+                            Hidden by default; revealed in setupRoleSection().
+                        -->
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/tilRole"
+                            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:visibility="gone"
+                            app:boxStrokeColor="@color/border"
+                            app:boxStrokeWidth="1dp"
+                            app:boxCornerRadiusTopStart="@dimen/_8sdp"
+                            app:boxCornerRadiusTopEnd="@dimen/_8sdp"
+                            app:boxCornerRadiusBottomStart="@dimen/_8sdp"
+                            app:boxCornerRadiusBottomEnd="@dimen/_8sdp">
+
+                            <AutoCompleteTextView
+                                android:id="@+id/spinnerRole"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="none"
+                                android:paddingStart="@dimen/_12sdp"
+                                android:paddingEnd="@dimen/_12sdp"
+                                android:paddingTop="@dimen/_14sdp"
+                                android:paddingBottom="@dimen/_14sdp"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/_14ssp"
+                                tools:text="@string/team_member" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <!-- Save Role — hidden until the OWNER picks a different value -->
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnSaveRole"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_44sdp"
+                            android:layout_marginTop="@dimen/_12sdp"
+                            style="@style/App.Button.Primary"
+                            android:text="@string/save_role"
+                            android:textAllCaps="false"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_14ssp"
+                            android:visibility="gone"
+                            app:cornerRadius="@dimen/_8sdp" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="@dimen/_16sdp"
+                        android:layout_marginBottom="@dimen/_16sdp"
+                        android:background="@color/divider" />
+
+                    <!-- Joined date -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/joined"
+                            android:textColor="@color/secondary_text"
+                            android:textSize="@dimen/_12ssp" />
+
+                        <TextView
+                            android:id="@+id/tvJoinedDate"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_15ssp"
+                            android:textStyle="bold"
+                            tools:text="@string/jan_15_2025" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- ── Remove User button ── -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRemoveUser"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_48sdp"
+                android:layout_marginTop="@dimen/_24sdp"
+                android:layout_marginBottom="@dimen/_16sdp"
+                android:text="@string/remove_user"
+                android:textAllCaps="false"
+                android:textSize="@dimen/_15ssp"
+                android:visibility="visible"
+                app:cornerRadius="@dimen/_8sdp"
+                style="@style/App.Button.Primary"
+                app:strokeWidth="1dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ══════════════════════════════════════════
+         PRIMARY  — Black & White
+    ══════════════════════════════════════════ -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- ══════════════════════════════════════════
+         SECONDARY — Gray scale
+    ══════════════════════════════════════════ -->
+    <color name="gray_50">#F9FAFB</color>
+    <color name="gray_100">#F3F4F6</color>
+    <color name="gray_200">#E5E7EB</color>
+    <color name="gray_300">#D1D5DB</color>
+    <color name="gray_400">#9CA3AF</color>
+    <color name="gray_500">#6B7280</color>
+    <color name="gray_600">#4B5563</color>
+    <color name="gray_700">#374151</color>
+    <color name="gray_800">#1F2937</color>
+    <color name="gray_900">#111827</color>
+
+    <!-- ══════════════════════════════════════════
+         BRAND — Dark Blue (matches web -primary / -primary2)
+    ══════════════════════════════════════════ -->
+    <color name="dark_blue">#17324D</color>
+    <color name="dark_blue_light">#24577A</color>
+    <color name="dark_blue_surface">#EDF7FF</color>
+    <color name="dark_blue_deep">#122942</color>
+
+    <!-- ══════════════════════════════════════════
+         SEMANTIC  — keep minimal, used only for status
+    ══════════════════════════════════════════ -->
+    <color name="success">#16A34A</color>
+    <color name="success_surface">#F0FDF4</color>
+    <color name="error">#EF4444</color>
+    <color name="error_surface">#FFF1F2</color>
+    <color name="warning">#F59E0B</color>
+    <color name="warning_surface">#FFFBEB</color>
+
+    <!-- ══════════════════════════════════════════
+         ALIASES  — named by purpose, reference above
+    ══════════════════════════════════════════ -->
+
+    <!-- Backgrounds — matches web -bg: #eef3f8 -->
+    <color name="background">#EEF3F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F6F8FB</color>
+
+    <!-- Text — matches web -text: #172033 and -muted: #697386 -->
+    <color name="text_primary">#172033</color>
+    <color name="text_secondary">#697386</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="text_disabled">#D1D5DB</color>
+    <color name="text_on_dark">#FFFFFF</color>
+
+    <!-- Borders / Dividers — matches web -line: #dfe7f1 -->
+    <color name="divider">#DFE7F1</color>
+    <color name="border">#DFE7F1</color>
+    <color name="border_focus">#8BD3FF</color>
+
+    <!-- Buttons — gradient from dark_blue to dark_blue_light -->
+    <color name="btn_primary">#17324D</color>
+    <color name="btn_primary_text">#FFFFFF</color>
+    <color name="btn_secondary">#EEF6FF</color>
+    <color name="btn_secondary_text">#24577A</color>
+    <color name="btn_disabled">#D1D5DB</color>
+    <color name="btn_disabled_text">#9CA3AF</color>
+    <color name="btn_danger">#EF4444</color>
+    <color name="btn_danger_surface">#FFF1F2</color>
+
+    <!-- Icons -->
+    <color name="icon_primary">#172033</color>
+    <color name="icon_secondary">#697386</color>
+    <color name="icon_disabled">#D1D5DB</color>
+
+    <!-- Avatar / Badge -->
+    <color name="secondary">#48B8FF</color>
+    <color name="badge_bg">#EEF6FF</color>
+    <color name="badge_text">#24577A</color>
+
+    <!-- Role Badges — matches web badge styles -->
+    <color name="badge_owner_bg">#F3E8FF</color>
+    <color name="badge_owner_text">#7C3AED</color>
+    <color name="badge_team_lead_bg">#E0F2FE</color>
+    <color name="badge_team_lead_text">#0369A1</color>
+    <color name="badge_member_bg">#DCFCE7</color>
+    <color name="badge_member_text">#15803D</color>
+
+    <!-- Tab -->
+    <color name="tab_selected">#17324D</color>
+    <color name="tab_unselected">#9CA3AF</color>
+
+    <!-- Bottom Nav -->
+    <color name="nav_selected">#17324D</color>
+    <color name="nav_unselected">#9CA3AF</color>
+
+    <!-- Card -->
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_stroke">#DFE7F1</color>
+
+    <!-- Accent — matches web -accent: #48b8ff -->
+    <color name="accent">#48B8FF</color>
+    <color name="accent_surface">#EDF7FF</color>
+
+    <!-- Keep legacy aliases used in existing code -->
+    <color name="primary">#17324D</color>
+    <color name="primary_dark">#122942</color>
+    <color name="secondary_text">#697386</color>
+    <color name="hint_text">#9CA3AF</color>
+    <color name="primary_text">#172033</color>
+    <color name="background_primary">#EEF3F8</color>
+    <color name="primary_button">#17324D</color>
+    <color name="dark_text">#172033</color>
+    <color name="green">#16A34A</color>
+    <color name="red">#EF4444</color>
+    <color name="icon_tint">#697386</color>
+    <color name="disabled_button">#D1D5DB</color>
+
+</resources>

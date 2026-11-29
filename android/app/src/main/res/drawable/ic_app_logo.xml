@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    StandUp Track logo — matches the web "SUT" logo-mark:
+    • Blue rounded-square background  (#17324d)
+    • White "SUT" block letters centered
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Blue rounded-square background (matches web logo-mark primary gradient) -->
+    <path
+        android:fillColor="#17324d"
+        android:pathData="M16,0 H92 A16,16 0 0 1 108,16 V92 A16,16 0 0 1 92,108 H16 A16,16 0 0 1 0,92 V16 A16,16 0 0 1 16,0 Z" />
+
+    <!-- S — x: 15–37, y: 35–73 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M15,35 H37 V40 H15 Z
+                          M15,40 H20 V52 H15 Z
+                          M15,52 H37 V57 H15 Z
+                          M32,57 H37 V68 H32 Z
+                          M15,68 H37 V73 H15 Z" />
+
+    <!-- U — x: 43–65, y: 35–73 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,35 H48 V68 H43 Z
+                          M60,35 H65 V68 H60 Z
+                          M43,68 H65 V73 H43 Z" />
+
+    <!-- T — x: 71–93, y: 35–73 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71,35 H93 V40 H71 Z
+                          M79,40 H84 V73 H79 Z" />
+
+</vector>
